@@ -1,0 +1,10 @@
+# secrets
+.env
+# large local outputs
+results/**/emb/
+__pycache__/
+# third-party papers downloaded for citation checking (do not redistribute)
+paper/refs_src/*.pdf
+paper/refs_src/*.txt
+paper/refs_src/*.md
+!paper/refs_src/CITATION_CHECK.md
