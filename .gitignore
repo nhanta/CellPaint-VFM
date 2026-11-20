@@ -1,10 +1,26 @@
+# ---------------------------------------------------------------------------
+# For now this repository only records the OpenPhenom predictions.
+# Everything is ignored except the files listed below: the paper drafts (paper/),
+# the downloaded reference papers, the video, data, weights, results, notes and code.
+# When the code is released, remove this block and keep the rules further down.
+/*
+!/.gitignore
+!/results/
+/results/*
+!/results/predictions_openphenom_before_run.md
+!/results/predictions_openphenom.md
+!/results/PROVENANCE_openphenom.md
+# ---------------------------------------------------------------------------
+
 # secrets
 .env
 # large local outputs
 results/**/emb/
 __pycache__/
 # third-party papers downloaded for citation checking (do not redistribute)
-paper/refs_src/*.pdf
-paper/refs_src/*.txt
-paper/refs_src/*.md
-!paper/refs_src/CITATION_CHECK.md
+paper/refs_src/
+# unpublished drafts and notes
+paper/
+video/
+KNOWLEDGE.md
+CLAUDE.md
