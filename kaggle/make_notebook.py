@@ -39,8 +39,15 @@ ap.add_argument("--name", default="step1_bbbc021")
 ap.add_argument("--run", action="append", default=None, help='"<tile> <size> cfg cfg ..."')
 ap.add_argument("--celldino", action="store_true")
 ap.add_argument("--kernel-id", default=None, help="user/slug; writes kernel-metadata.json")
+ap.add_argument("--finetune", nargs="*", default=None, metavar="VARIANT",
+                help="physics-informed fine-tuning on CPJUMP1 (finetune_jump.py), e.g. --finetune phys std; "
+                     "each variant is then evaluated on BBBC021 with celldino_ca:perchannel:pct")
+ap.add_argument("--ft-args", default="", help="extra arguments for finetune_jump.py")
 args = ap.parse_args()
-runs = [r.split() for r in (args.run or ["256 224"])]
+runs = [r.split() for r in (args.run or ([] if args.finetune else ["256 224"]))]
+if args.finetune:
+    args.celldino = True
+    SOURCES += ["cpvfm/physics.py", "cpvfm/lora.py", "cpvfm/jump.py", "finetune_jump.py", "leak_probe.py"]
 needs_calib = any(len(r) == 2 for r in runs) or any(":plate" in c for r in runs for c in r[2:])
 
 SETUP = '''%cd /kaggle/working
@@ -107,7 +114,7 @@ for s in SOURCES:
     body = (ROOT / s).read_text(encoding="utf-8").strip() or "# package marker"  # %%writefile needs a body
     cells.append(code(f"%%writefile {s}\n" + body))
 cells += [
-    code('run("pip install -q timm tifffile")\n'
+    code('run("pip install -q timm tifffile imagecodecs")\n'
          "import timm; print('timm', timm.__version__)"),
     md("Fetch the images (about 11,500 TIFFs). The cell stops if any file is missing."),
     code('run("python fetch_bbbc021.py --data /tmp/bbbc021 --threads 24")\n'
@@ -115,10 +122,30 @@ cells += [
 ]
 if needs_calib:
     cells.append(code('run("python calibrate.py --data /tmp/bbbc021 --out /kaggle/working/calib")'))
-cells.append(md("Smoke test on 16 fields per run to check the models and measure the speed."))
+if args.finetune:
+    cells.append(md("Physics-informed LoRA fine-tuning on CPJUMP1 (CC0). A 20-step run first checks the "
+                    "pipeline and the speed; the JUMP tile cache is shared by the variants."))
+    cells.append(code('run("python finetune_jump.py --variant phys --steps 20 --out /tmp/ft_smoke.pth '
+                      f'--cache /tmp/jump_tiles.npz --log /tmp/ft_smoke {args.ft_args}")'))
+    for v in args.finetune:
+        cells.append(code(f'run("python finetune_jump.py --variant {v} --out /tmp/ca_{v}.pth '
+                          f'--cache /tmp/jump_tiles.npz --log /kaggle/working/finetune {args.ft_args}")\n'
+                          f'os.environ["CELLDINO_CA_WEIGHTS"] = "/tmp/ca_{v}.pth"\n'
+                          f'run("python extract.py --data /tmp/bbbc021 --out /kaggle/working/emb_{v} '
+                          f'--tile 256 --size 224 --workers 4 --configs celldino_ca:perchannel:pct")\n'
+                          'del os.environ["CELLDINO_CA_WEIGHTS"]\n'
+                          f'run("python evaluate.py /kaggle/working/emb_{v}/*.npz --out /kaggle/working/eval_{v}")\n'
+                          f'run("python leak_probe.py /kaggle/working/emb_{v}/celldino_ca_perchannel_pct_t256.npz")'))
+    cells.append(code("import pandas as pd\n"
+                      "for v in " + repr(list(args.finetune)) + ":\n"
+                      "    d = pd.read_csv(f'/kaggle/working/eval_{v}/summary.csv')\n"
+                      "    print(v); print(d[d.norm.isin(['none', 'tvn_pooled'])].to_string(index=False))"))
+if runs:
+    cells.append(md("Smoke test on 16 fields per run to check the models and measure the speed."))
 cells += [code(extract_cmd(r, f"/tmp/smoke{i}", " --limit 16")) for i, r in enumerate(runs)]
 cells += [code(extract_cmd(r, "/kaggle/working/emb")) for r in runs]
-cells.append(code('run("python evaluate.py /kaggle/working/emb/*.npz --out /kaggle/working/eval")\n'
+if runs:
+    cells.append(code('run("python evaluate.py /kaggle/working/emb/*.npz --out /kaggle/working/eval")\n'
                   "import pandas as pd\n"
                   "pd.read_csv('/kaggle/working/eval/summary.csv').sort_values(['norm', 'NSCB'], ascending=False)"))
 

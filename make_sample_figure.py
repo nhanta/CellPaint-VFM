@@ -39,7 +39,7 @@ T = {
     "a": ("(a) Week 9 plate, raw DNA", "(a) Đĩa tuần 9, DNA thô"),
     "b": ("(b) Week 7 plate, raw DNA", "(b) Đĩa tuần 7, DNA thô"),
     "c": ("(c) percentile", "(c) phân vị"),
-    "d": ("(d) per-plate $(I-b)/k$", "(d) theo đĩa $(I-b)/k$"),
+    "d": ("(d) per-plate $(I-\\hat b)/k$", "(d) theo đĩa $(I-\\hat b)/k$"),
     "e": ("(e) per-plate, square root", "(e) theo đĩa, căn bậc hai"),
 }
 L = lambda k: T[k][1 if VI else 0]

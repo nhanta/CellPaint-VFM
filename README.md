@@ -23,11 +23,17 @@ The question is the one asked of astronomical images in recent work on VFMs for 
 
 ## Results
 
-_Filled in from `results/eval/summary.csv` after `job_extract.sh`._
+Every accuracy reported in the manuscript can be recomputed from the per-treatment predictions in `results/`. Each `*_nsc_pred.csv` / `*_nscb_pred.csv` has one row per treatment (compound, concentration, true MoA, predicted MoA); `summary.csv` in the same folder lists the accuracies, and `compare.py A_pred.csv B_pred.csv` gives the exact McNemar test between two configurations.
 
-| backbone | mode | norm | dim | NSC | NSCB |
-|---|---|---|---|---|---|
-| | | | | | |
+| folder | content |
+|---|---|
+| `results/eval_v2/` | frozen natural-image models (ResNet-50, DINOv2, DINOv3), colour and per-channel, percentile scaling |
+| `results/kaggle_step1/` | Cell-DINO and OpenPhenom, and every model with per-plate calibration (`plate`, `plate_sqrt`); calibration tables in `calib/calib.csv` |
+| `results/kaggle_step2/{v2,s1,s2}/` | fine-tuning, three runs, re-imaging (`eval_phys`) and standard augmentations (`eval_std`), training histories |
+| `results/kaggle_step3/` | training-set size and diversity experiment E0–E3; `analyse_step3.py` writes `step3_summary.csv` and `step3_mcnemar.csv` |
+| `results/paper_stats.csv` | paired tests quoted in the manuscript, written by `paper_stats.py` |
+
+Embeddings and model weights are not included; the Cell-DINO and OpenPhenom weights are licensed for non-commercial research and are not redistributed.
 
 ## Reproduce (Kaggle, one T4)
 
@@ -47,6 +53,13 @@ calibrate.py       per-plate background and DMSO level (input variants plate, pl
 extract.py         field embeddings for many model:mode:input configurations in one pass (GPU)
 evaluate.py        well/treatment profiles, normalisation, NSC/NSCB
 check_data.py      all 3 channels present for the MoA subset
+leak_probe.py      plate and batch prediction from DMSO embeddings
+compare.py         exact McNemar test and bootstrap interval between two configurations
+cpvfm/physics.py   image formation model, gain and noise estimation, re-imaging of tiles
+cpvfm/lora.py      low-rank adapters on the qkv and proj projections, merge into the weights
+cpvfm/jump.py      CPJUMP1 field access from the Cell Painting Gallery
+finetune_jump.py   fine-tuning of Cell-DINO CA on re-imaged JUMP tiles (main experiment)
+finetune_jump_v2.py  same fine-tuning with field-level validation and a held-out plate (E0–E3)
 ```
 
 ## Data

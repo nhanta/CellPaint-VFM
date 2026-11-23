@@ -1,0 +1,7 @@
+embedding,norm,dim,NSC,n_NSC,NSCB,n_NSCB
+celldino_ca_perchannel_pct_t256,none,6144,0.9029,103,0.7283,92
+celldino_ca_perchannel_pct_t256,dmso_z,6144,0.7476,103,0.6413,92
+celldino_ca_perchannel_pct_t256,tvn,6144,0.6893,103,0.9239,92
+celldino_ca_perchannel_pct_t256,center,6144,0.8835,103,0.7391,92
+celldino_ca_perchannel_pct_t256,center_pooled,6144,0.8835,103,0.7065,92
+celldino_ca_perchannel_pct_t256,tvn_pooled,6144,0.9806,103,0.9457,92

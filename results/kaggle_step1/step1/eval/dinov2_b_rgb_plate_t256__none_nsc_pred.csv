@@ -1,0 +1,104 @@
+compound,concentration,moa,pred
+ALLN,3.0,Protein degradation,Protein degradation
+ALLN,100.0,Protein degradation,Protein degradation
+AZ-A,0.1,Aurora kinase inhibitors,DNA damage
+AZ-A,0.3,Aurora kinase inhibitors,DNA damage
+AZ-A,1.0,Aurora kinase inhibitors,DNA damage
+AZ-A,3.0,Aurora kinase inhibitors,DNA damage
+AZ-A,10.0,Aurora kinase inhibitors,Aurora kinase inhibitors
+AZ-A,30.0,Aurora kinase inhibitors,Aurora kinase inhibitors
+AZ-C,0.001,Eg5 inhibitors,Eg5 inhibitors
+AZ-C,0.003,Eg5 inhibitors,Eg5 inhibitors
+AZ-C,0.01,Eg5 inhibitors,Eg5 inhibitors
+AZ-C,0.03,Eg5 inhibitors,Eg5 inhibitors
+AZ-C,0.1,Eg5 inhibitors,Eg5 inhibitors
+AZ-C,0.3,Eg5 inhibitors,Eg5 inhibitors
+AZ-C,1.0,Eg5 inhibitors,Eg5 inhibitors
+AZ-J,1.0,Epithelial,Epithelial
+AZ-J,3.0,Epithelial,Epithelial
+AZ-J,10.0,Epithelial,Epithelial
+AZ-U,1.0,Epithelial,Epithelial
+AZ-U,3.0,Epithelial,Epithelial
+AZ-U,10.0,Epithelial,Epithelial
+AZ138,0.03,Eg5 inhibitors,Eg5 inhibitors
+AZ138,0.1,Eg5 inhibitors,Eg5 inhibitors
+AZ138,0.3,Eg5 inhibitors,Eg5 inhibitors
+AZ138,1.0,Eg5 inhibitors,Eg5 inhibitors
+AZ138,3.0,Eg5 inhibitors,Eg5 inhibitors
+AZ258,0.1,Aurora kinase inhibitors,Aurora kinase inhibitors
+AZ258,0.3,Aurora kinase inhibitors,Aurora kinase inhibitors
+AZ258,1.0,Aurora kinase inhibitors,Aurora kinase inhibitors
+AZ841,0.1,Aurora kinase inhibitors,Aurora kinase inhibitors
+AZ841,0.3,Aurora kinase inhibitors,Aurora kinase inhibitors
+AZ841,1.0,Aurora kinase inhibitors,Aurora kinase inhibitors
+MG-132,0.1,Protein degradation,Protein degradation
+MG-132,3.0,Protein degradation,Protein degradation
+PD-169316,3.0,Kinase inhibitors,Kinase inhibitors
+PD-169316,10.0,Kinase inhibitors,Kinase inhibitors
+PP-2,3.0,Epithelial,DNA replication
+PP-2,10.0,Epithelial,Epithelial
+alsterpaullone,1.0,Kinase inhibitors,Kinase inhibitors
+alsterpaullone,3.0,Kinase inhibitors,Kinase inhibitors
+anisomycin,0.3,Protein synthesis,Protein synthesis
+anisomycin,1.0,Protein synthesis,Protein synthesis
+bryostatin,0.3,Kinase inhibitors,Kinase inhibitors
+camptothecin,0.003,DNA replication,DNA replication
+camptothecin,0.01,DNA replication,DNA replication
+camptothecin,0.03,DNA replication,DNA replication
+chlorambucil,10.0,DNA damage,DNA damage
+cisplatin,10.0,DNA damage,Microtubule destabilizers
+colchicine,0.03,Microtubule destabilizers,DNA damage
+cyclohexamide,5.0,Protein synthesis,Protein synthesis
+cyclohexamide,15.0,Protein synthesis,Protein synthesis
+cyclohexamide,50.0,Protein synthesis,Protein synthesis
+cytochalasin B,10.0,Actin disruptors,Actin disruptors
+cytochalasin B,30.0,Actin disruptors,Actin disruptors
+cytochalasin D,0.3,Actin disruptors,Microtubule stabilizers
+demecolcine,0.3,Microtubule destabilizers,Microtubule destabilizers
+demecolcine,1.0,Microtubule destabilizers,Microtubule destabilizers
+demecolcine,3.0,Microtubule destabilizers,Microtubule destabilizers
+demecolcine,10.0,Microtubule destabilizers,Microtubule destabilizers
+docetaxel,0.03,Microtubule stabilizers,Microtubule stabilizers
+docetaxel,0.1,Microtubule stabilizers,Microtubule stabilizers
+docetaxel,0.3,Microtubule stabilizers,Microtubule stabilizers
+emetine,0.1,Protein synthesis,Protein synthesis
+emetine,0.3,Protein synthesis,Protein synthesis
+emetine,1.0,Protein synthesis,Protein synthesis
+epothilone B,0.1,Microtubule stabilizers,Eg5 inhibitors
+epothilone B,0.3,Microtubule stabilizers,Microtubule stabilizers
+epothilone B,1.0,Microtubule stabilizers,Microtubule stabilizers
+etoposide,1.0,DNA damage,DNA damage
+etoposide,3.0,DNA damage,DNA damage
+etoposide,10.0,DNA damage,DNA damage
+floxuridine,10.0,DNA replication,DNA replication
+floxuridine,30.0,DNA replication,DNA replication
+lactacystin,10.0,Protein degradation,Protein degradation
+latrunculin B,1.0,Actin disruptors,Aurora kinase inhibitors
+latrunculin B,3.0,Actin disruptors,Actin disruptors
+methotrexate,10.0,DNA replication,DNA replication
+mevinolin/lovastatin,1.5,Cholesterol-lowering,Cholesterol-lowering
+mevinolin/lovastatin,5.0,Cholesterol-lowering,Cholesterol-lowering
+mevinolin/lovastatin,15.0,Cholesterol-lowering,Cholesterol-lowering
+mitomycin C,0.1,DNA damage,DNA damage
+mitomycin C,0.3,DNA damage,DNA damage
+mitomycin C,1.0,DNA damage,DNA damage
+mitomycin C,3.0,DNA damage,DNA damage
+mitoxantrone,0.003,DNA replication,DNA replication
+mitoxantrone,0.01,DNA replication,DNA replication
+nocodazole,1.0,Microtubule destabilizers,Microtubule destabilizers
+nocodazole,3.0,Microtubule destabilizers,Microtubule destabilizers
+proteasome inhibitor I,0.1,Protein degradation,Protein degradation
+proteasome inhibitor I,3.0,Protein degradation,Protein degradation
+simvastatin,2.0,Cholesterol-lowering,Cholesterol-lowering
+simvastatin,6.0,Cholesterol-lowering,Cholesterol-lowering
+simvastatin,20.0,Cholesterol-lowering,Cholesterol-lowering
+taxol,0.3,Microtubule stabilizers,Microtubule stabilizers
+taxol,1.0,Microtubule stabilizers,Microtubule stabilizers
+taxol,3.0,Microtubule stabilizers,Microtubule stabilizers
+vincristine,0.003,Microtubule destabilizers,Microtubule destabilizers
+vincristine,0.01,Microtubule destabilizers,Microtubule destabilizers
+vincristine,0.03,Microtubule destabilizers,Microtubule destabilizers
+vincristine,0.1,Microtubule destabilizers,Microtubule destabilizers
+vincristine,0.3,Microtubule destabilizers,Microtubule destabilizers
+vincristine,1.0,Microtubule destabilizers,Microtubule destabilizers
+vincristine,3.0,Microtubule destabilizers,Microtubule destabilizers

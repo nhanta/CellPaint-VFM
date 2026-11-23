@@ -65,7 +65,10 @@ def build(key: str, img_size: int | None = None, path: str | Path | None = None)
                             embed_dim=dim, depth=depth, num_heads=heads, mlp_ratio=4,
                             qkv_bias=True, init_values=1.0, num_classes=0,
                             dynamic_img_size=True)
-    sd = torch.load(path or weights_dir() / file, map_location="cpu", weights_only=True)
+    # A fine-tuned (LoRA-merged) model can replace the released weights for one key:
+    # set <KEY>_WEIGHTS, e.g. CELLDINO_CA_WEIGHTS=/kaggle/tmp/ca_phys.pth (timm key layout).
+    path = path or os.environ.get(key.upper() + "_WEIGHTS") or weights_dir() / file
+    sd = torch.load(path, map_location="cpu", weights_only=True)
     if isinstance(sd, dict) and "model" in sd:
         sd = sd["model"]
     sd = convert_state_dict(sd)

@@ -1,0 +1,149 @@
+question,A,B,rule,n,acc_A,acc_B,A_only,B_only,p_mcnemar,ci_low,ci_high
+per-channel vs colour,resnet50_in1k_perchannel_pct_t256 [none],resnet50_in1k_rgb_pct_t256 [none],NSC,103,91.3,89.3,4,2,0.6875,-1.9,6.8
+per-channel vs colour,resnet50_in1k_perchannel_pct_t256 [none],resnet50_in1k_rgb_pct_t256 [none],NSCB,92,76.1,67.4,8,0,0.0078,3.3,15.2
+per-channel vs colour,resnet50_in1k_perchannel_pct_t256 [tvn_pooled],resnet50_in1k_rgb_pct_t256 [tvn_pooled],NSC,103,97.1,92.2,5,0,0.0625,1.0,9.7
+per-channel vs colour,resnet50_in1k_perchannel_pct_t256 [tvn_pooled],resnet50_in1k_rgb_pct_t256 [tvn_pooled],NSCB,92,92.4,85.9,6,0,0.0312,2.2,12.0
+per-channel vs colour,dinov2_s_perchannel_pct_t256 [none],dinov2_s_rgb_pct_t256 [none],NSC,103,96.1,90.3,6,0,0.0312,1.9,10.7
+per-channel vs colour,dinov2_s_perchannel_pct_t256 [none],dinov2_s_rgb_pct_t256 [none],NSCB,92,81.5,72.8,8,0,0.0078,3.3,15.2
+per-channel vs colour,dinov2_s_perchannel_pct_t256 [tvn_pooled],dinov2_s_rgb_pct_t256 [tvn_pooled],NSC,103,94.2,97.1,1,4,0.375,-7.8,1.0
+per-channel vs colour,dinov2_s_perchannel_pct_t256 [tvn_pooled],dinov2_s_rgb_pct_t256 [tvn_pooled],NSCB,92,91.3,91.3,3,3,1.0,-5.4,5.4
+per-channel vs colour,dinov2_b_perchannel_pct_t256 [none],dinov2_b_rgb_pct_t256 [none],NSC,103,96.1,94.2,2,0,0.5,0.0,4.9
+per-channel vs colour,dinov2_b_perchannel_pct_t256 [none],dinov2_b_rgb_pct_t256 [none],NSCB,92,85.9,78.3,7,0,0.0156,2.2,13.0
+per-channel vs colour,dinov2_b_perchannel_pct_t256 [tvn_pooled],dinov2_b_rgb_pct_t256 [tvn_pooled],NSC,103,95.1,94.2,4,3,1.0,-3.9,5.8
+per-channel vs colour,dinov2_b_perchannel_pct_t256 [tvn_pooled],dinov2_b_rgb_pct_t256 [tvn_pooled],NSCB,92,91.3,89.1,5,3,0.7266,-4.3,8.7
+per-channel vs colour,dinov2_l_perchannel_pct_t256 [none],dinov2_l_rgb_pct_t256 [none],NSC,103,95.1,91.3,5,1,0.2188,0.0,8.7
+per-channel vs colour,dinov2_l_perchannel_pct_t256 [none],dinov2_l_rgb_pct_t256 [none],NSCB,92,85.9,73.9,11,0,0.001,5.4,19.6
+per-channel vs colour,dinov2_l_perchannel_pct_t256 [tvn_pooled],dinov2_l_rgb_pct_t256 [tvn_pooled],NSC,103,95.1,95.1,3,3,1.0,-4.9,4.9
+per-channel vs colour,dinov2_l_perchannel_pct_t256 [tvn_pooled],dinov2_l_rgb_pct_t256 [tvn_pooled],NSCB,92,91.3,88.0,5,2,0.4531,-2.2,8.7
+per-channel vs colour,dinov3_s_perchannel_pct_t256 [none],dinov3_s_rgb_pct_t256 [none],NSC,103,95.1,91.3,5,1,0.2188,0.0,8.7
+per-channel vs colour,dinov3_s_perchannel_pct_t256 [none],dinov3_s_rgb_pct_t256 [none],NSCB,92,85.9,76.1,10,1,0.0117,3.3,17.4
+per-channel vs colour,dinov3_s_perchannel_pct_t256 [tvn_pooled],dinov3_s_rgb_pct_t256 [tvn_pooled],NSC,103,94.2,96.1,1,3,0.625,-5.8,1.9
+per-channel vs colour,dinov3_s_perchannel_pct_t256 [tvn_pooled],dinov3_s_rgb_pct_t256 [tvn_pooled],NSCB,92,91.3,90.2,4,3,1.0,-4.3,6.5
+per-channel vs colour,dinov3_b_perchannel_pct_t256 [none],dinov3_b_rgb_pct_t256 [none],NSC,103,95.1,92.2,4,1,0.375,-1.0,7.8
+per-channel vs colour,dinov3_b_perchannel_pct_t256 [none],dinov3_b_rgb_pct_t256 [none],NSCB,92,85.9,73.9,11,0,0.001,5.4,18.5
+per-channel vs colour,dinov3_b_perchannel_pct_t256 [tvn_pooled],dinov3_b_rgb_pct_t256 [tvn_pooled],NSC,103,95.1,96.1,1,2,1.0,-4.9,1.9
+per-channel vs colour,dinov3_b_perchannel_pct_t256 [tvn_pooled],dinov3_b_rgb_pct_t256 [tvn_pooled],NSCB,92,92.4,92.4,2,2,1.0,-4.3,4.3
+per-channel vs colour,dinov3_l_perchannel_pct_t256 [none],dinov3_l_rgb_pct_t256 [none],NSC,103,96.1,95.1,1,0,1.0,0.0,2.9
+per-channel vs colour,dinov3_l_perchannel_pct_t256 [none],dinov3_l_rgb_pct_t256 [none],NSCB,92,87.0,80.4,6,0,0.0312,2.2,12.0
+per-channel vs colour,dinov3_l_perchannel_pct_t256 [tvn_pooled],dinov3_l_rgb_pct_t256 [tvn_pooled],NSC,103,97.1,97.1,1,1,1.0,-2.9,2.9
+per-channel vs colour,dinov3_l_perchannel_pct_t256 [tvn_pooled],dinov3_l_rgb_pct_t256 [tvn_pooled],NSCB,92,92.4,93.5,0,1,1.0,-3.3,0.0
+tvn_pooled vs none,resnet50_in1k_perchannel_pct_t256 [tvn_pooled],resnet50_in1k_perchannel_pct_t256 [none],NSC,103,97.1,91.3,7,1,0.0703,1.0,11.7
+tvn_pooled vs none,resnet50_in1k_perchannel_pct_t256 [tvn_pooled],resnet50_in1k_perchannel_pct_t256 [none],NSCB,92,92.4,76.1,16,1,0.0003,8.7,25.0
+tvn_pooled vs none,resnet50_in1k_rgb_pct_t256 [tvn_pooled],resnet50_in1k_rgb_pct_t256 [none],NSC,103,92.2,89.3,9,6,0.6072,-4.9,10.7
+tvn_pooled vs none,resnet50_in1k_rgb_pct_t256 [tvn_pooled],resnet50_in1k_rgb_pct_t256 [none],NSCB,92,85.9,67.4,22,5,0.0015,8.7,29.3
+tvn_pooled vs none,dinov2_s_perchannel_pct_t256 [tvn_pooled],dinov2_s_perchannel_pct_t256 [none],NSC,103,94.2,96.1,2,4,0.6875,-6.8,2.9
+tvn_pooled vs none,dinov2_s_perchannel_pct_t256 [tvn_pooled],dinov2_s_perchannel_pct_t256 [none],NSCB,92,91.3,81.5,13,4,0.049,1.1,18.5
+tvn_pooled vs none,dinov2_s_rgb_pct_t256 [tvn_pooled],dinov2_s_rgb_pct_t256 [none],NSC,103,97.1,90.3,8,1,0.0391,1.9,12.6
+tvn_pooled vs none,dinov2_s_rgb_pct_t256 [tvn_pooled],dinov2_s_rgb_pct_t256 [none],NSCB,92,91.3,72.8,18,1,0.0001,10.9,27.2
+tvn_pooled vs none,dinov2_b_perchannel_pct_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [none],NSC,103,95.1,96.1,2,3,1.0,-5.8,2.9
+tvn_pooled vs none,dinov2_b_perchannel_pct_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [none],NSCB,92,91.3,85.9,8,3,0.2266,-1.1,13.0
+tvn_pooled vs none,dinov2_b_rgb_pct_t256 [tvn_pooled],dinov2_b_rgb_pct_t256 [none],NSC,103,94.2,94.2,4,4,1.0,-5.8,5.8
+tvn_pooled vs none,dinov2_b_rgb_pct_t256 [tvn_pooled],dinov2_b_rgb_pct_t256 [none],NSCB,92,89.1,78.3,13,3,0.0213,3.3,19.6
+tvn_pooled vs none,dinov2_l_perchannel_pct_t256 [tvn_pooled],dinov2_l_perchannel_pct_t256 [none],NSC,103,95.1,95.1,3,3,1.0,-4.9,4.9
+tvn_pooled vs none,dinov2_l_perchannel_pct_t256 [tvn_pooled],dinov2_l_perchannel_pct_t256 [none],NSCB,92,91.3,85.9,8,3,0.2266,-1.1,13.0
+tvn_pooled vs none,dinov2_l_rgb_pct_t256 [tvn_pooled],dinov2_l_rgb_pct_t256 [none],NSC,103,95.1,91.3,7,3,0.3438,-1.9,9.7
+tvn_pooled vs none,dinov2_l_rgb_pct_t256 [tvn_pooled],dinov2_l_rgb_pct_t256 [none],NSCB,92,88.0,73.9,17,4,0.0072,5.4,23.9
+tvn_pooled vs none,dinov3_s_perchannel_pct_t256 [tvn_pooled],dinov3_s_perchannel_pct_t256 [none],NSC,103,94.2,95.1,3,4,1.0,-5.8,3.9
+tvn_pooled vs none,dinov3_s_perchannel_pct_t256 [tvn_pooled],dinov3_s_perchannel_pct_t256 [none],NSCB,92,91.3,85.9,9,4,0.2668,-2.2,13.0
+tvn_pooled vs none,dinov3_s_rgb_pct_t256 [tvn_pooled],dinov3_s_rgb_pct_t256 [none],NSC,103,96.1,91.3,7,2,0.1797,-1.0,10.7
+tvn_pooled vs none,dinov3_s_rgb_pct_t256 [tvn_pooled],dinov3_s_rgb_pct_t256 [none],NSCB,92,90.2,76.1,15,2,0.0023,6.5,22.8
+tvn_pooled vs none,dinov3_b_perchannel_pct_t256 [tvn_pooled],dinov3_b_perchannel_pct_t256 [none],NSC,103,95.1,95.1,3,3,1.0,-4.9,4.9
+tvn_pooled vs none,dinov3_b_perchannel_pct_t256 [tvn_pooled],dinov3_b_perchannel_pct_t256 [none],NSCB,92,92.4,85.9,9,3,0.146,-1.1,14.1
+tvn_pooled vs none,dinov3_b_rgb_pct_t256 [tvn_pooled],dinov3_b_rgb_pct_t256 [none],NSC,103,96.1,92.2,6,2,0.2891,-1.0,9.7
+tvn_pooled vs none,dinov3_b_rgb_pct_t256 [tvn_pooled],dinov3_b_rgb_pct_t256 [none],NSCB,92,92.4,73.9,19,2,0.0002,9.8,27.2
+tvn_pooled vs none,dinov3_l_perchannel_pct_t256 [tvn_pooled],dinov3_l_perchannel_pct_t256 [none],NSC,103,97.1,96.1,3,2,1.0,-2.9,4.9
+tvn_pooled vs none,dinov3_l_perchannel_pct_t256 [tvn_pooled],dinov3_l_perchannel_pct_t256 [none],NSCB,92,92.4,87.0,7,2,0.1797,-1.1,12.0
+tvn_pooled vs none,dinov3_l_rgb_pct_t256 [tvn_pooled],dinov3_l_rgb_pct_t256 [none],NSC,103,97.1,95.1,3,1,0.625,-1.9,5.8
+tvn_pooled vs none,dinov3_l_rgb_pct_t256 [tvn_pooled],dinov3_l_rgb_pct_t256 [none],NSCB,92,93.5,80.4,13,1,0.0018,5.4,20.7
+tvn_pooled vs none,celldino_ca_perchannel_pct_t256 [tvn_pooled],celldino_ca_perchannel_pct_t256 [none],NSC,103,97.1,81.6,16,0,0.0,8.7,22.3
+tvn_pooled vs none,celldino_ca_perchannel_pct_t256 [tvn_pooled],celldino_ca_perchannel_pct_t256 [none],NSCB,92,92.4,67.4,25,2,0.0,15.2,34.8
+Cell-DINO vs natural,celldino_ca_perchannel_pct_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSC,103,81.6,96.1,1,16,0.0003,-22.3,-7.8
+Cell-DINO vs natural,celldino_ca_perchannel_pct_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSCB,92,67.4,85.9,0,17,0.0,-27.2,-10.9
+Cell-DINO vs natural,celldino_ca_perchannel_pct_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSC,103,97.1,95.1,2,0,0.5,0.0,4.9
+Cell-DINO vs natural,celldino_ca_perchannel_pct_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSCB,92,92.4,91.3,2,1,1.0,-2.2,5.4
+Cell-DINO vs natural,celldino_ca_perchannel_pct_t256 [none],dinov3_l_perchannel_pct_t256 [none],NSC,103,81.6,96.1,1,16,0.0003,-22.3,-7.8
+Cell-DINO vs natural,celldino_ca_perchannel_pct_t256 [none],dinov3_l_perchannel_pct_t256 [none],NSCB,92,67.4,87.0,0,18,0.0,-28.3,-12.0
+Cell-DINO vs natural,celldino_ca_perchannel_pct_t256 [tvn_pooled],dinov3_l_perchannel_pct_t256 [tvn_pooled],NSC,103,97.1,97.1,2,2,1.0,-3.9,3.9
+Cell-DINO vs natural,celldino_ca_perchannel_pct_t256 [tvn_pooled],dinov3_l_perchannel_pct_t256 [tvn_pooled],NSCB,92,92.4,92.4,2,2,1.0,-4.3,4.3
+tvn_pooled vs none,celldino_hpa_native_pct_t256 [tvn_pooled],celldino_hpa_native_pct_t256 [none],NSC,103,96.1,82.5,15,1,0.0005,6.8,21.4
+tvn_pooled vs none,celldino_hpa_native_pct_t256 [tvn_pooled],celldino_hpa_native_pct_t256 [none],NSCB,92,89.1,64.1,26,3,0.0,15.2,34.8
+Cell-DINO vs natural,celldino_hpa_native_pct_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSC,103,82.5,96.1,0,14,0.0001,-20.4,-7.8
+Cell-DINO vs natural,celldino_hpa_native_pct_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSCB,92,64.1,85.9,1,21,0.0,-30.4,-13.0
+Cell-DINO vs natural,celldino_hpa_native_pct_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSC,103,96.1,95.1,3,2,1.0,-2.9,5.8
+Cell-DINO vs natural,celldino_hpa_native_pct_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSCB,92,89.1,91.3,1,3,0.625,-6.5,2.2
+Cell-DINO vs natural,celldino_hpa_native_pct_t256 [none],dinov3_l_perchannel_pct_t256 [none],NSC,103,82.5,96.1,0,14,0.0001,-20.4,-7.8
+Cell-DINO vs natural,celldino_hpa_native_pct_t256 [none],dinov3_l_perchannel_pct_t256 [none],NSCB,92,64.1,87.0,1,22,0.0,-31.5,-14.1
+Cell-DINO vs natural,celldino_hpa_native_pct_t256 [tvn_pooled],dinov3_l_perchannel_pct_t256 [tvn_pooled],NSC,103,96.1,97.1,2,3,1.0,-4.9,2.9
+Cell-DINO vs natural,celldino_hpa_native_pct_t256 [tvn_pooled],dinov3_l_perchannel_pct_t256 [tvn_pooled],NSCB,92,89.1,92.4,1,4,0.375,-8.7,1.1
+tvn_pooled vs none,celldino_cp_native_pct_t128 [tvn_pooled],celldino_cp_native_pct_t128 [none],NSC,103,82.5,68.0,19,4,0.0026,5.8,23.3
+tvn_pooled vs none,celldino_cp_native_pct_t128 [tvn_pooled],celldino_cp_native_pct_t128 [none],NSCB,92,72.8,59.8,17,5,0.0169,3.3,22.8
+Cell-DINO vs natural,celldino_cp_native_pct_t128 [none],dinov2_b_perchannel_pct_t256 [none],NSC,103,68.0,96.1,0,29,0.0,-36.9,-19.4
+Cell-DINO vs natural,celldino_cp_native_pct_t128 [none],dinov2_b_perchannel_pct_t256 [none],NSCB,92,59.8,85.9,1,25,0.0,-35.9,-17.4
+Cell-DINO vs natural,celldino_cp_native_pct_t128 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSC,103,82.5,95.1,1,14,0.001,-20.4,-5.8
+Cell-DINO vs natural,celldino_cp_native_pct_t128 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSCB,92,72.8,91.3,0,17,0.0,-27.2,-10.9
+Cell-DINO vs natural,celldino_cp_native_pct_t128 [none],dinov3_l_perchannel_pct_t256 [none],NSC,103,68.0,96.1,0,29,0.0,-36.9,-19.4
+Cell-DINO vs natural,celldino_cp_native_pct_t128 [none],dinov3_l_perchannel_pct_t256 [none],NSCB,92,59.8,87.0,1,26,0.0,-37.0,-17.4
+Cell-DINO vs natural,celldino_cp_native_pct_t128 [tvn_pooled],dinov3_l_perchannel_pct_t256 [tvn_pooled],NSC,103,82.5,97.1,1,16,0.0003,-22.3,-7.8
+Cell-DINO vs natural,celldino_cp_native_pct_t128 [tvn_pooled],dinov3_l_perchannel_pct_t256 [tvn_pooled],NSCB,92,72.8,92.4,1,19,0.0,-28.3,-10.9
+tvn_pooled vs none,openphenom_native_pct_t256 [tvn_pooled],openphenom_native_pct_t256 [none],NSC,103,85.4,60.2,27,1,0.0,16.5,34.0
+tvn_pooled vs none,openphenom_native_pct_t256 [tvn_pooled],openphenom_native_pct_t256 [none],NSCB,92,76.1,52.2,23,1,0.0,15.2,33.7
+Cell-DINO vs natural,openphenom_native_pct_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSC,103,60.2,96.1,0,37,0.0,-45.6,-26.2
+Cell-DINO vs natural,openphenom_native_pct_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSCB,92,52.2,85.9,0,31,0.0,-43.5,-23.9
+Cell-DINO vs natural,openphenom_native_pct_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSC,103,85.4,95.1,3,13,0.0213,-17.5,-1.9
+Cell-DINO vs natural,openphenom_native_pct_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSCB,92,76.1,91.3,2,16,0.0013,-23.9,-7.6
+Cell-DINO vs natural,openphenom_native_pct_t256 [none],dinov3_l_perchannel_pct_t256 [none],NSC,103,60.2,96.1,0,37,0.0,-45.6,-26.2
+Cell-DINO vs natural,openphenom_native_pct_t256 [none],dinov3_l_perchannel_pct_t256 [none],NSCB,92,52.2,87.0,0,32,0.0,-44.6,-25.0
+Cell-DINO vs natural,openphenom_native_pct_t256 [tvn_pooled],dinov3_l_perchannel_pct_t256 [tvn_pooled],NSC,103,85.4,97.1,2,14,0.0042,-19.4,-4.9
+Cell-DINO vs natural,openphenom_native_pct_t256 [tvn_pooled],dinov3_l_perchannel_pct_t256 [tvn_pooled],NSCB,92,76.1,92.4,2,17,0.0007,-25.0,-7.6
+DINOv3 vs DINOv2,dinov3_l_perchannel_pct_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSC,103,96.1,96.1,0,0,1.0,0.0,0.0
+DINOv3 vs DINOv2,dinov3_l_perchannel_pct_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSCB,92,87.0,85.9,1,0,1.0,0.0,3.3
+DINOv3 vs DINOv2,dinov3_l_rgb_pct_t256 [none],dinov2_b_rgb_pct_t256 [none],NSC,103,95.1,94.2,1,0,1.0,0.0,2.9
+DINOv3 vs DINOv2,dinov3_l_rgb_pct_t256 [none],dinov2_b_rgb_pct_t256 [none],NSCB,92,80.4,78.3,2,0,0.5,0.0,5.4
+ResNet vs DINOv2,resnet50_in1k_perchannel_pct_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSC,103,91.3,96.1,1,6,0.125,-9.7,0.0
+ResNet vs DINOv2,resnet50_in1k_perchannel_pct_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSCB,92,76.1,85.9,2,11,0.0225,-17.4,-2.2
+plate scaling vs pct,dinov2_b_perchannel_plate_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSC,103,94.2,96.1,0,2,0.5,-4.9,0.0
+plate scaling vs pct,dinov2_b_perchannel_plate_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSCB,92,85.9,85.9,0,0,1.0,0.0,0.0
+plate scaling vs pct,dinov2_b_perchannel_plate_sqrt_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSC,103,96.1,96.1,0,0,1.0,0.0,0.0
+plate scaling vs pct,dinov2_b_perchannel_plate_sqrt_t256 [none],dinov2_b_perchannel_pct_t256 [none],NSCB,92,87.0,85.9,1,0,1.0,0.0,3.3
+plate scaling vs pct,dinov2_b_rgb_plate_t256 [none],dinov2_b_rgb_pct_t256 [none],NSC,103,90.3,94.2,0,4,0.125,-7.8,-1.0
+plate scaling vs pct,dinov2_b_rgb_plate_t256 [none],dinov2_b_rgb_pct_t256 [none],NSCB,92,69.6,78.3,0,8,0.0078,-14.1,-3.3
+plate scaling vs pct,dinov2_b_rgb_plate_sqrt_t256 [none],dinov2_b_rgb_pct_t256 [none],NSC,103,94.2,94.2,1,1,1.0,-2.9,2.9
+plate scaling vs pct,dinov2_b_rgb_plate_sqrt_t256 [none],dinov2_b_rgb_pct_t256 [none],NSCB,92,76.1,78.3,1,3,0.625,-6.5,2.2
+plate scaling vs pct,celldino_ca_perchannel_plate_t256 [none],celldino_ca_perchannel_pct_t256 [none],NSC,103,81.6,81.6,0,0,1.0,0.0,0.0
+plate scaling vs pct,celldino_ca_perchannel_plate_t256 [none],celldino_ca_perchannel_pct_t256 [none],NSCB,92,67.4,67.4,0,0,1.0,0.0,0.0
+plate scaling vs pct,celldino_ca_perchannel_plate_sqrt_t256 [none],celldino_ca_perchannel_pct_t256 [none],NSC,103,81.6,81.6,1,1,1.0,-2.9,2.9
+plate scaling vs pct,celldino_ca_perchannel_plate_sqrt_t256 [none],celldino_ca_perchannel_pct_t256 [none],NSCB,92,58.7,67.4,0,8,0.0078,-15.2,-3.3
+plate scaling vs pct,celldino_hpa_native_plate_t256 [none],celldino_hpa_native_pct_t256 [none],NSC,103,82.5,82.5,2,2,1.0,-3.9,3.9
+plate scaling vs pct,celldino_hpa_native_plate_t256 [none],celldino_hpa_native_pct_t256 [none],NSCB,92,65.2,64.1,1,0,1.0,0.0,3.3
+plate scaling vs pct,celldino_hpa_native_plate_sqrt_t256 [none],celldino_hpa_native_pct_t256 [none],NSC,103,73.8,82.5,1,10,0.0117,-14.6,-2.9
+plate scaling vs pct,celldino_hpa_native_plate_sqrt_t256 [none],celldino_hpa_native_pct_t256 [none],NSCB,92,50.0,64.1,3,16,0.0044,-22.8,-5.4
+plate scaling vs pct,openphenom_native_plate_t256 [none],openphenom_native_pct_t256 [none],NSC,103,62.1,60.2,4,2,0.6875,-2.9,6.8
+plate scaling vs pct,openphenom_native_plate_t256 [none],openphenom_native_pct_t256 [none],NSCB,92,53.3,52.2,2,1,1.0,-2.2,5.4
+plate scaling vs pct,openphenom_native_plate_sqrt_t256 [none],openphenom_native_pct_t256 [none],NSC,103,60.2,60.2,9,9,1.0,-7.8,7.8
+plate scaling vs pct,openphenom_native_plate_sqrt_t256 [none],openphenom_native_pct_t256 [none],NSCB,92,43.5,52.2,6,14,0.1153,-17.4,1.1
+DINOv3 vs DINOv2,dinov3_l_perchannel_pct_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSC,103,97.1,95.1,3,1,0.625,-1.9,5.8
+DINOv3 vs DINOv2,dinov3_l_perchannel_pct_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSCB,92,92.4,91.3,2,1,1.0,-2.2,5.4
+DINOv3 vs DINOv2,dinov3_l_rgb_pct_t256 [tvn_pooled],dinov2_b_rgb_pct_t256 [tvn_pooled],NSC,103,97.1,94.2,3,0,0.25,0.0,6.8
+DINOv3 vs DINOv2,dinov3_l_rgb_pct_t256 [tvn_pooled],dinov2_b_rgb_pct_t256 [tvn_pooled],NSCB,92,93.5,89.1,4,0,0.125,1.1,8.7
+ResNet vs DINOv2,resnet50_in1k_perchannel_pct_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSC,103,97.1,95.1,2,0,0.5,0.0,4.9
+ResNet vs DINOv2,resnet50_in1k_perchannel_pct_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSCB,92,92.4,91.3,2,1,1.0,-2.2,5.4
+plate scaling vs pct,dinov2_b_perchannel_plate_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSC,103,97.1,95.1,2,0,0.5,0.0,4.9
+plate scaling vs pct,dinov2_b_perchannel_plate_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSCB,92,93.5,91.3,2,0,0.5,0.0,5.4
+plate scaling vs pct,dinov2_b_perchannel_plate_sqrt_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSC,103,95.1,95.1,1,1,1.0,-2.9,2.9
+plate scaling vs pct,dinov2_b_perchannel_plate_sqrt_t256 [tvn_pooled],dinov2_b_perchannel_pct_t256 [tvn_pooled],NSCB,92,91.3,91.3,1,1,1.0,-3.3,3.3
+plate scaling vs pct,dinov2_b_rgb_plate_t256 [tvn_pooled],dinov2_b_rgb_pct_t256 [tvn_pooled],NSC,103,92.2,94.2,2,4,0.6875,-6.8,2.9
+plate scaling vs pct,dinov2_b_rgb_plate_t256 [tvn_pooled],dinov2_b_rgb_pct_t256 [tvn_pooled],NSCB,92,87.0,89.1,3,5,0.7266,-8.7,3.3
+plate scaling vs pct,dinov2_b_rgb_plate_sqrt_t256 [tvn_pooled],dinov2_b_rgb_pct_t256 [tvn_pooled],NSC,103,96.1,94.2,3,1,0.625,-1.9,5.8
+plate scaling vs pct,dinov2_b_rgb_plate_sqrt_t256 [tvn_pooled],dinov2_b_rgb_pct_t256 [tvn_pooled],NSCB,92,89.1,89.1,2,2,1.0,-4.3,4.3
+plate scaling vs pct,celldino_ca_perchannel_plate_t256 [tvn_pooled],celldino_ca_perchannel_pct_t256 [tvn_pooled],NSC,103,98.1,97.1,1,0,1.0,0.0,2.9
+plate scaling vs pct,celldino_ca_perchannel_plate_t256 [tvn_pooled],celldino_ca_perchannel_pct_t256 [tvn_pooled],NSCB,92,93.5,92.4,1,0,1.0,0.0,3.3
+plate scaling vs pct,celldino_ca_perchannel_plate_sqrt_t256 [tvn_pooled],celldino_ca_perchannel_pct_t256 [tvn_pooled],NSC,103,96.1,97.1,1,2,1.0,-3.9,1.9
+plate scaling vs pct,celldino_ca_perchannel_plate_sqrt_t256 [tvn_pooled],celldino_ca_perchannel_pct_t256 [tvn_pooled],NSCB,92,88.0,92.4,1,5,0.2188,-9.8,0.0
+plate scaling vs pct,celldino_hpa_native_plate_t256 [tvn_pooled],celldino_hpa_native_pct_t256 [tvn_pooled],NSC,103,94.2,96.1,0,2,0.5,-4.9,0.0
+plate scaling vs pct,celldino_hpa_native_plate_t256 [tvn_pooled],celldino_hpa_native_pct_t256 [tvn_pooled],NSCB,92,87.0,89.1,1,3,0.625,-6.5,2.2
+plate scaling vs pct,celldino_hpa_native_plate_sqrt_t256 [tvn_pooled],celldino_hpa_native_pct_t256 [tvn_pooled],NSC,103,90.3,96.1,0,6,0.0312,-10.7,-1.9
+plate scaling vs pct,celldino_hpa_native_plate_sqrt_t256 [tvn_pooled],celldino_hpa_native_pct_t256 [tvn_pooled],NSCB,92,80.4,89.1,1,9,0.0215,-15.2,-2.2
+plate scaling vs pct,openphenom_native_plate_t256 [tvn_pooled],openphenom_native_pct_t256 [tvn_pooled],NSC,103,84.5,85.4,3,4,1.0,-5.8,3.9
+plate scaling vs pct,openphenom_native_plate_t256 [tvn_pooled],openphenom_native_pct_t256 [tvn_pooled],NSCB,92,79.3,76.1,3,0,0.25,0.0,7.6
+plate scaling vs pct,openphenom_native_plate_sqrt_t256 [tvn_pooled],openphenom_native_pct_t256 [tvn_pooled],NSC,103,79.6,85.4,2,8,0.1094,-11.7,0.0
+plate scaling vs pct,openphenom_native_plate_sqrt_t256 [tvn_pooled],openphenom_native_pct_t256 [tvn_pooled],NSCB,92,66.3,76.1,2,11,0.0225,-17.4,-3.3

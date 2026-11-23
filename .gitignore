@@ -13,11 +13,23 @@
 /kaggle/*
 !/kaggle/kcli.py
 !/kaggle/make_notebook.py
+!/kaggle/make_ablation_notebooks.py
+# results: only the per-treatment predictions, accuracy summaries, calibration
+# tables and training histories (no embeddings, logs or copies of the code)
 !/results/
-/results/*
+/results/**
+!/results/**/
 !/results/predictions_openphenom_before_run.md
 !/results/predictions_openphenom.md
 !/results/PROVENANCE_openphenom.md
+!/results/paper_stats.csv
+!/results/**/*_pred.csv
+!/results/**/summary*.csv
+!/results/**/calib.csv
+!/results/**/calib_jump.json
+!/results/**/history*.json
+!/results/kaggle_step3/step3_*.csv
+!/results/kaggle_step3/analyse_step3.py
 # ---------------------------------------------------------------------------
 
 # secrets
