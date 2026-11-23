@@ -14,6 +14,8 @@
 !/kaggle/kcli.py
 !/kaggle/make_notebook.py
 !/kaggle/make_ablation_notebooks.py
+# Lean 4 formalisation (sources only; the .lake build cache is ignored below)
+!/lean/
 # results: only the per-treatment predictions, accuracy summaries, calibration
 # tables and training histories (no embeddings, logs or copies of the code)
 !/results/
@@ -38,6 +40,7 @@
 __pycache__/
 *.pyc
 results/**/emb/
+lean/.lake/
 # third-party papers downloaded for citation checking (do not redistribute)
 paper/refs_src/
 # unpublished drafts and notes

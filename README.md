@@ -60,6 +60,7 @@ cpvfm/lora.py      low-rank adapters on the qkv and proj projections, merge into
 cpvfm/jump.py      CPJUMP1 field access from the Cell Painting Gallery
 finetune_jump.py   fine-tuning of Cell-DINO CA on re-imaged JUMP tiles (main experiment)
 finetune_jump_v2.py  same fine-tuning with field-level validation and a held-out plate (E0–E3)
+lean/              Lean 4 proofs of the supplementary note (see lean/README.md)
 ```
 
 ## Data
