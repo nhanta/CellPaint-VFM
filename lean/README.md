@@ -15,6 +15,11 @@ lake env lean Check.lean    # print the axioms used by every result
 
 `Check.lean` runs `#print axioms` on each result. Every result depends only on `propext`,
 `Classical.choice` and `Quot.sound`; a proof that used `sorry` would list `sorryAx`.
+Last checked on 2026-11-23: `lake build` completed and all 17 results printed only these three axioms.
+
+Both files import all of Mathlib, so loading them needs several GB of memory. On a machine with
+little free memory, build the two modules one after the other:
+`lake build PhysHarmonize.Harmonize`, then `lake build PhysHarmonize.Physics`.
 
 ## Correspondence with the supplementary note
 
