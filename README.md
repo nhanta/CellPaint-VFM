@@ -18,7 +18,7 @@ Cells treated identically but imaged on two different plates can receive differe
 
 ## Main results
 
-MoA accuracy (percent) of the Channel-Adaptive Cell-DINO model on BBBC021. Fine-tuned values are means over three training runs.
+MoA accuracy (percent) of the channel-adaptive Cell-DINO model on BBBC021. Fine-tuned values are means over three training runs.
 
 | Model | Raw NSC | Raw NSCB | Pooled TVN NSC | Pooled TVN NSCB | Plate probe ↓ |
 |---|---:|---:|---:|---:|---:|
