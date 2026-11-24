@@ -10,12 +10,11 @@ Code, per-treatment predictions and machine-checked proofs for the manuscript of
 
 Cells treated identically but imaged on two different plates can receive different profiles. This is a *batch effect*. We model how a fluorescence image is formed, with Poisson photon counting, a plate-dependent photon budget, gain, offset, read noise, blur and crosstalk. The model is used to re-image [JUMP Cell Painting](https://jump-cellpainting.broadinstitute.org/) fields as if they had been recorded on other plates. The channel-adaptive Cell-DINO model is then fine-tuned with low-rank adapters (LoRA), so that a re-imaged tile keeps an embedding close to that of the recorded tile. Everything is evaluated by mechanism-of-action (MoA) retrieval on **BBBC021**, which is never used for training.
 
-```mermaid
-flowchart LR
-    A["Image formation model<br/>photons, gain, offset,<br/>noise, blur, crosstalk"] --> B["Re-image JUMP tiles<br/>as if from another plate"]
-    B --> C["Fine-tune Cell-DINO CA<br/>with LoRA (1.2 M parameters)"]
-    C --> D["BBBC021 test set<br/>MoA nearest-neighbour<br/>NSC / NSCB"]
-```
+<p align="center">
+  <img src="assets/fig_method.png" alt="Method overview: image formation model, fine-tuning with re-imaged JUMP tiles, model architecture with LoRA, and evaluation on BBBC021" width="100%">
+</p>
+
+*Figure 2 of the manuscript.* (a) The image formation model. Solid boxes are parameters that act as an affine map on the expected image. (b) Fine-tuning on JUMP. A frozen reference model embeds the recorded tile, and the model with LoRA embeds the same tile re-imaged with (a). (c) Architecture of Cell-DINO CA with LoRA on the attention projections. (d) Evaluation on BBBC021, with the three corrections (1)–(3) shown in green.
 
 ## Main results
 
