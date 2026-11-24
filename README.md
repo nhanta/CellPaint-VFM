@@ -28,7 +28,7 @@ MoA accuracy (percent) of the Channel-Adaptive Cell-DINO model on BBBC021. Fine-
 
 - With raw profiles, fine-tuning with re-imaging raises NSC accuracy from 81.6% to 90.6%. It beats fine-tuning with standard augmentations in all three runs (exact McNemar test, p ≤ 0.016). The DMSO embeddings also carry less plate information (plate probe; chance level 1.8%).
 - The gain holds with three times as many training tiles, and with 23 instead of 8 training plates.
-- Per-plate intensity calibration barely changes the embeddings of the cell-specific models, and it does not significantly improve any of the four frozen models tested. Gain, offset and photon budget act on the expected image as a per-channel affine map. The per-tile standardisation of these models already removes such a map.
+- Per-plate intensity scaling barely changes the embeddings of the cell-specific models, and it does not significantly improve any of the four frozen models tested. Gain, offset and photon budget act on the expected image as a per-channel affine map. The per-tile standardisation of these models already removes such a map.
 - Normalising against the DMSO control wells (pooled TVN) brings the frozen and fine-tuned models to similar NSC accuracy (97.1–98.1%). Fine-tuning therefore helps mainly when no control wells are available.
 
 NSC means that the nearest neighbour must be a different compound (103 treatments). NSCB means that it must also come from a different batch (92 treatments).
@@ -73,7 +73,7 @@ Every accuracy in the manuscript can be recomputed from the per-treatment predic
 | Folder | Content | Manuscript |
 |---|---|---|
 | `results/eval_v2/` | frozen natural-image models (ResNet-50, DINOv2, DINOv3), colour and per channel | Tables 2–4 |
-| `results/kaggle_step1/` | Cell-DINO and OpenPhenom; all models with per-plate scaling (`plate`, `plate_sqrt`); calibration tables in `*/calib/calib.csv` | Tables 2–5 |
+| `results/kaggle_step1/` | Cell-DINO and OpenPhenom; all models with per-plate scaling (`plate`, `plate_sqrt`); per-plate background and DMSO levels in `*/calib/calib.csv` | Tables 2–5 |
 | `results/kaggle_step2/{v2,s1,s2}/` | fine-tuning, three training runs: re-imaging (`eval_phys`) and standard augmentations (`eval_std`), with training histories | Table 6, upper block |
 | `results/kaggle_step3/` | size and diversity of the training set; `analyse_step3.py` writes `step3_summary.csv` and `step3_mcnemar.csv` | Table 6, lower block |
 | `results/paper_stats.csv` | paired tests quoted in the text | |
@@ -115,7 +115,7 @@ The full pipeline was run on Kaggle with one T4 GPU. `python kaggle/make_noteboo
 
 ## Formal proofs
 
-The supplementary note proves that intensity calibration cannot add information (a Blackwell-type result). It also proves that a model invariant to a transformation cannot tell an image from its transformed version. These results are formalised in Lean 4 with Mathlib. All 17 results depend only on Lean's three standard axioms. See [`lean/README.md`](lean/README.md).
+The supplementary note proves that intensity correction cannot add information (a Blackwell-type result). It also proves that a model invariant to a transformation cannot tell an image from its transformed version. These results are formalised in Lean 4 with Mathlib. All 17 results depend only on Lean's three standard axioms. See [`lean/README.md`](lean/README.md).
 
 ## License
 
