@@ -3,7 +3,7 @@
 fig_cosine.pdf : per-field distance 1 - cos between the embedding of a field under
                  per-plate scaling (or its square root) and under percentile scaling,
                  against two randomly paired fields. Tests the affine prediction.
-fig_slope.pdf  : MoA accuracy raw -> pooled TVN for all 18 configurations (Table 1).
+fig_slope.pdf  : MoA accuracy raw -> pooled TVN for all 18 configurations (Table 2).
 
 Run: python make_figures.py   (writes paper/figs/*.pdf; Vietnamese labels with --vi)
 """
@@ -116,7 +116,7 @@ def fig_cosine():
     plt.close(fig)
 
 
-# Table 1 of the paper (percentile scaling): raw NSC, raw NSCB, TVN NSC, TVN NSCB.
+# Table 2 of the paper (percentile scaling): raw NSC, raw NSCB, TVN NSC, TVN NSCB.
 TAB1 = [
     ("ResNet-50", "c", 89.3, 67.4, 92.2, 85.9), ("ResNet-50", "p", 91.3, 76.1, 97.1, 92.4),
     ("DINOv2 S", "c", 90.3, 72.8, 97.1, 91.3), ("DINOv2 S", "p", 96.1, 81.5, 94.2, 91.3),

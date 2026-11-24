@@ -1,4 +1,4 @@
-"""Plate and batch information in DMSO embeddings (Table 3): logistic regression on PCA-50.
+"""Plate and batch information in DMSO embeddings (Table 5): logistic regression on PCA-50.
 Run from the project root: python batch_leak.py"""
 import numpy as np, pandas as pd, sys
 from sklearn.decomposition import PCA
