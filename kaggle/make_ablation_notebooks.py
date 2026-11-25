@@ -3,6 +3,8 @@
   python kaggle/make_ablation_notebooks.py
       -> kaggle/step3_ablation_a/  E0, E1, E2 (8 original plates; 96, 192, 288 fields per plate), phys
       -> kaggle/step3_ablation_b/  E3 (23 compound plates, 100 fields per plate), phys and std
+      -> kaggle/step3_ablation_c/  E0 std (control on the original set, same validation split)
+  python kaggle/make_ablation_notebooks.py step3_ablation_c   builds only the named notebook(s)
 
 All runs: seed 0, data seed 0, 1500 steps, validation split by field (5 %) and the held-out plate
 BR00117011 (U2OS, 48 h, no anomaly flag). The published notebooks (step2_*) and finetune_jump.py
@@ -28,7 +30,12 @@ RUNS = {
         ("E3", "phys", "--plates all --fields-per-plate 100"),
         ("E3", "std", "--plates all --fields-per-plate 100"),
     ],
+    # 2026-11-25: control on the original set with the same validation split as E0-E3
+    "step3_ablation_c": [
+        ("E0", "std", "--plates original8 --fields-per-plate 96"),
+    ],
 }
+ONLY = [a for a in __import__("sys").argv[1:] if not a.startswith("--")]  # build only these notebooks
 
 
 def code(src):
@@ -45,6 +52,8 @@ user = json.loads((TEMPLATE.parent / "kernel-metadata.json").read_text(encoding=
 setup_run, setup_weights = ("".join(tpl["cells"][i]["source"]) for i in (1, 2))
 
 for name, runs in RUNS.items():
+    if ONLY and name not in ONLY:
+        continue
     cells = [md(f"# CellPaint-VFM: {name}\n\n"
                 "Data-size and diversity ablation of the physics-informed fine-tuning (finetune_jump_v2.py).\n"
                 "Settings: **Accelerator = GPU T4**, **Internet = On**, the private Cell-DINO weights dataset attached.\n"
