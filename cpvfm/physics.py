@@ -135,8 +135,10 @@ def physics_view(img: np.ndarray, gain: np.ndarray, offset: np.ndarray, rng: np.
 
 # JUMP fields have a high photon count (DNA gain about 0.27 grey levels per electron, so bright
 # nuclei hold tens of thousands of electrons) and keeping 25% of the photons hardly changes them.
-# The kept fraction is therefore drawn log-uniformly down to 0.3%, which covers recordings with
-# far fewer photons (older cameras, shorter exposures); measured on CPJUMP1 tiles, the median
-# correlation with the recorded tile is 0.997 at 5%, 0.97 at 1% and 0.76 at 0.3%.
+# The kept fraction is therefore drawn log-uniformly down to 0.3%, so that every order of
+# magnitude of the fraction gets the same share of samples. Correlation between a tile and its
+# copy after thinning only (thinning_check.py; 8 CPJUMP1 plates, 2,880 single-channel tiles),
+# median over all channels: 1.000 at 25%, 0.999 at 5%, 0.994 at 1%, 0.963 at 0.3%. The dim Mito
+# channel changes most: at 0.3% its median is 0.80 and its 10th percentile 0.20.
 DEFAULT_TARGET = dict(thin=(0.003, 1.0), thin_log=True, blur=(0.0, 2.0), xtalk=(0.0, 0.05),
                       illum=(0.0, 0.25), gain=(0.5, 2.0), offset=(100.0, 600.0), read=(2.0, 15.0))
