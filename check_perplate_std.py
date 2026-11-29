@@ -11,6 +11,10 @@ import numpy as np, pandas as pd
 from evaluate import load, well_profiles, normalise, treatment_profiles, nn_accuracy
 
 R = Path("results/kaggle_step1")
+import sys as _sys
+if not Path("results/kaggle_step1/celldino/emb/celldino_ca_perchannel_pct_t256.npz").exists():
+    _sys.exit("The field embeddings (results/*/emb/*.npz) are not in the repository. "
+              "Recreate them with extract.py (README, section Reproducing) and run from the project root.")
 FILES = sorted(R.glob("*/emb/*_pct_t*.npz"))  # the 18 frozen configurations, percentile scaling
 
 def zfloor(wells, X):

@@ -8,6 +8,7 @@
 !/README.md
 !/LICENSE
 !/requirements.txt
+!/requirements-lock.txt
 !/assets/
 !/*.py
 !/cpvfm/

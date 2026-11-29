@@ -1,0 +1,16 @@
+# Exact versions used for every number computed on the local machine (Python 3.11.9, Windows, CPU):
+# the statistics, the plate and batch probes (Tables 2 and 4), the checks and the figures.
+# The plate probe depends on the library versions: the same embeddings and code gave plate
+# accuracies 0.6 to 1.6 points higher in the Kaggle image of 2026, so use these versions to
+# reproduce the reported values. GPU steps (extraction, fine-tuning) ran in the Kaggle image.
+#   pip install -r requirements-lock.txt
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.17.1
+scikit-learn==1.9.0
+matplotlib==3.11.1
+torch==2.15.0
+timm==1.0.31
+tifffile==2026.3.3
+requests==2.34.2
+huggingface_hub==2.4.0

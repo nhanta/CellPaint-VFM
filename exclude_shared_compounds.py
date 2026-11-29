@@ -2,7 +2,7 @@
 import pandas as pd
 from scipy.stats import binomtest
 
-R = "D:/Projects/CellPaint-VFM/results/"
+R = "results/"  # run from the project root
 SHARED = {"anisomycin", "colchicine", "epothilone B", "PP-2", "simvastatin"}
 F = "celldino_ca_perchannel_pct_t256__none_{}_pred.csv"
 runs = {"frozen": R + "kaggle_step1/celldino/eval/"}

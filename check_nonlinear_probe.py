@@ -18,7 +18,12 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.svm import SVC
 
+from pathlib import Path
 R = "results/"
+import sys as _sys
+if not Path("results/kaggle_step1/celldino/emb/celldino_ca_perchannel_pct_t256.npz").exists():
+    _sys.exit("The field embeddings (results/*/emb/*.npz) are not in the repository. "
+              "Recreate them with extract.py (README, section Reproducing) and run from the project root.")
 CFGS = [("frozen DINOv2 B/14 per channel", "kaggle_step1/step1/emb/dinov2_b_perchannel_pct_t256"),
         ("frozen DINOv2 B/14 colour", "kaggle_step1/step1/emb/dinov2_b_rgb_pct_t256"),
         ("frozen Cell-DINO CA", "kaggle_step1/celldino/emb/celldino_ca_perchannel_pct_t256"),

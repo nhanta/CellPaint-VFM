@@ -12,7 +12,12 @@ from sklearn.model_selection import GroupKFold, cross_val_score
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
+from pathlib import Path
 F = "celldino_ca_perchannel_pct_t256.npz"
+import sys as _sys
+if not Path("results/kaggle_step1/celldino/emb/celldino_ca_perchannel_pct_t256.npz").exists():
+    _sys.exit("The field embeddings (results/*/emb/*.npz) are not in the repository. "
+              "Recreate them with extract.py (README, section Reproducing) and run from the project root.")
 CFGS = [("frozen", "kaggle_step1/celldino/emb/")]
 CFGS += [(f"step2 {r} re-imaging", f"kaggle_step2/{r}/emb_phys/") for r in ("v2", "s1", "s2")]
 CFGS += [(f"step2 {r} standard", f"kaggle_step2/{r}/emb_std/") for r in ("v2", "s1", "s2")]

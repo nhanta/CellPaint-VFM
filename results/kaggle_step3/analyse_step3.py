@@ -3,8 +3,8 @@
   python results/kaggle_step3/analyse_step3.py
 
 Reads the per-treatment predictions written by evaluate.py, the training histories and the
-leak-probe lines of the two Kaggle logs, and writes step3_summary.csv and step3_mcnemar.csv
-next to this script. Reference runs: frozen CA (kaggle_step1) and the three original
+plate and batch accuracies of results/leak_all_local.csv (all probes computed on one machine
+by leak_all_local.py), and writes step3_summary.csv and step3_mcnemar.csv next to this script. Reference runs: frozen CA (kaggle_step1) and the three original
 re-imaging runs on 8 plates x 96 fields (kaggle_step2 v2, s1, s2).
 """
 from __future__ import annotations
@@ -32,6 +32,7 @@ RUNS = {
     "E2_phys": HERE / "a/eval_E2_phys",
     "E3_phys": HERE / "b/eval_E3_phys",
     "E3_std": HERE / "b/eval_E3_std",
+    "E0_std": HERE / "c/eval_E0_std",
 }
 HIST = {
     "E0_phys": HERE / "a/ablation/history_E0_phys_s0.json",
@@ -39,8 +40,14 @@ HIST = {
     "E2_phys": HERE / "a/ablation/history_E2_phys_s0.json",
     "E3_phys": HERE / "b/ablation/history_E3_phys_s0.json",
     "E3_std": HERE / "b/ablation/history_E3_std_s0.json",
+    "E0_std": HERE / "c/ablation/history_E0_std_s0.json",
 }
-LOGS = [HERE / "a/cpvfm-step3-ablation-a.log", HERE / "b/cpvfm-step3-ablation-b.log"]
+LEAK = RES / "leak_all_local.csv"
+LEAK_NAMES = {"frozen": "frozen", "orig_phys_s0": "step2 v2 re-imaging", "orig_phys_s1": "step2 s1 re-imaging",
+              "orig_phys_s2": "step2 s2 re-imaging", "E0_phys": "step3 E0 re-imaging (original 8x96)",
+              "E1_phys": "step3 E1 re-imaging (double 8x192)", "E2_phys": "step3 E2 re-imaging (triple 8x288)",
+              "E3_phys": "step3 E3 re-imaging (23 plates)", "E3_std": "step3 E3 standard (23 plates)",
+              "E0_std": "step3 E0 standard (original 8x96)"}
 
 
 def pred(run: str, norm: str, rule: str) -> Path:
@@ -53,12 +60,10 @@ def acc(path: Path) -> float:
 
 
 def leak() -> dict:
-    out = {}
-    pat = re.compile(r"emb_(E\d_\w+?)/\S+: n=\d+ plate-acc=([\d.]+) batch-acc=([\d.]+)")
-    for log in LOGS:
-        for m in pat.finditer(log.read_text(encoding="utf-8")):
-            out[m.group(1)] = (round(100 * float(m.group(2)), 1), round(100 * float(m.group(3)), 1))
-    return out
+    """Plate and batch accuracy (percent) with the default PCA solver, as in Tables 2 and 4."""
+    d = pd.read_csv(LEAK).set_index("config")
+    return {run: (round(d.loc[name, "plate_randomized"], 1), round(d.loc[name, "batch_randomized"], 1))
+            for run, name in LEAK_NAMES.items()}
 
 
 def main():
@@ -87,7 +92,8 @@ def main():
 
     pairs = [(e, ref) for e in ("E0_phys", "E1_phys", "E2_phys", "E3_phys")
              for ref in ("frozen", "orig_phys_s0")]
-    pairs += [("E3_phys", "E3_std"), ("E3_std", "frozen"), ("E2_phys", "E0_phys"),
+    pairs += [("E3_phys", "E3_std"), ("E3_std", "frozen"), ("E0_phys", "E0_std"), ("E0_std", "frozen"),
+              ("E2_phys", "E0_phys"),
               ("E3_phys", "E2_phys"), ("E3_phys", "E0_phys")]
     mc = []
     for a, b in pairs:
