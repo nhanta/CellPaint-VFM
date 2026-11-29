@@ -125,7 +125,7 @@ python compare.py A_nsc_pred.csv B_nsc_pred.csv    # exact McNemar test between 
 
 ### 3. From the embeddings (no GPU)
 
-The field embeddings (`results/*/emb/*.npz`, about 2.2 GB for 40 configurations) are not in the repository because of their size. The scripts below need them and stop with a message if they are missing.
+The field embeddings (`results/*/emb/*.npz`) are not in the repository because of their size. 37 of the 40 configurations (all except OpenPhenom, whose licence does not allow it) are on Zenodo, [doi:10.5281/zenodo.24653768](https://doi.org/10.5281/zenodo.24653768), under CC BY-NC 4.0. Unzip `CellPaint-VFM_embeddings.zip` and move the content of its `embeddings/` folder into the repository root, so that the files land in `results/`. The scripts below need these files and stop with a message if they are missing.
 
 ```bash
 python batch_leak.py               # Table 4, upper block
