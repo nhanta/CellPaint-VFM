@@ -8,7 +8,7 @@
 
 Code, per-treatment predictions and machine-checked proofs for the manuscript of the same title.
 
-Cells treated identically but imaged on two different plates can receive different profiles. This is a *batch effect*. We model how a fluorescence image is formed, with Poisson-distributed photoelectron counts, a plate-dependent photon budget, gain, offset, read noise, blur and crosstalk. The model is used to re-image [JUMP Cell Painting](https://jump-cellpainting.broadinstitute.org/) fields as if they had been recorded on other plates. The channel-adaptive Cell-DINO model is then fine-tuned with low-rank adapters (LoRA), so that a re-imaged tile keeps an embedding close to that of the recorded tile. Everything is evaluated by mechanism-of-action (MoA) retrieval on **BBBC021**, which is never used for training.
+Cells treated identically but imaged on two different plates can receive different profiles. This is a *batch effect*. We model how a fluorescence image is formed, with Poisson-distributed photoelectron counts, a plate-dependent photon budget, gain, offset, read noise, blur and crosstalk. The model is used to re-image [JUMP Cell Painting](https://jump-cellpainting.broadinstitute.org/) fields as if they had been recorded on other plates. The channel-adaptive Cell-DINO model is then fine-tuned with low-rank adapters (LoRA), so that a re-imaged tile keeps an embedding close to that of the recorded tile. Everything is evaluated by mechanism-of-action (MoA) retrieval on **BBBC021**, which is never used for fine-tuning.
 
 <p align="center">
   <img src="assets/fig_method.png" alt="Method overview: image formation model, fine-tuning with re-imaged JUMP tiles, model architecture with LoRA, and evaluation on BBBC021" width="100%">
