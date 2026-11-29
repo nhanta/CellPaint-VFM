@@ -9,6 +9,10 @@
 !/LICENSE
 !/requirements.txt
 !/requirements-lock.txt
+!/zenodo/
+/zenodo/*
+!/zenodo/build_zenodo.py
+!/zenodo/README.md
 !/assets/
 !/*.py
 !/cpvfm/
