@@ -5,8 +5,9 @@
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 ![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)
 [![Lean 4](https://img.shields.io/badge/proofs-Lean%204%20%2B%20Mathlib-purple.svg)](lean/README.md)
+[![bioRxiv](https://img.shields.io/badge/bioRxiv-2026.11.30.770129-b31b1b.svg)](https://doi.org/10.64898/2026.11.30.770129)
 
-Code, per-treatment predictions and machine-checked proofs for the manuscript of the same title.
+Code, per-treatment predictions and machine-checked proofs for the [bioRxiv preprint](https://doi.org/10.64898/2026.11.30.770129) of the same title.
 
 Cells treated identically but imaged on two different plates can receive different profiles. This is a *batch effect*. We model how a fluorescence image is formed, with Poisson-distributed photoelectron counts, a plate-dependent photon budget, gain, offset, read noise, blur and crosstalk. The model is used to re-image [JUMP Cell Painting](https://jump-cellpainting.broadinstitute.org/) fields as if they had been recorded on other plates. The channel-adaptive Cell-DINO model is then fine-tuned with low-rank adapters (LoRA), so that a re-imaged tile keeps an embedding close to that of the recorded tile. Everything is evaluated by mechanism-of-action (MoA) retrieval on **BBBC021**, which is never used for fine-tuning.
 
@@ -164,4 +165,16 @@ The code in this repository is released under the [MIT License](LICENSE). The li
 
 ## Citation
 
-The preprint reference will be added here when it is posted.
+Ta, V. N. & Nguyen, T. H. M. Batch-effect correction for foundation-model cell profiling with an image formation model. *bioRxiv* (2026). https://doi.org/10.64898/2026.11.30.770129
+
+```bibtex
+@article{ta2026batch,
+  title   = {Batch-effect correction for foundation-model cell profiling with an image formation model},
+  author  = {Ta, Van Nhan and Nguyen, Thi Hong Minh},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.11.30.770129}
+}
+```
+
+The BBBC021 embeddings are cited separately as doi:10.5281/zenodo.24653768.
