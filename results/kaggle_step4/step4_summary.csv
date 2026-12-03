@@ -1,0 +1,10 @@
+run,none_nsc,none_nscb,tvn_pooled_nsc,tvn_pooled_nscb,val_field_start,val_field_end,val_plate_end
+frozen,81.6,67.4,97.1,92.4,,,
+E0 re-imaging,90.3,72.8,98.1,94.6,0.4786,0.0864,0.1145
+E0 standard,83.5,69.6,98.1,93.5,0.3897,0.1118,0.133
+standard then scaling s0,83.5,69.6,98.1,93.5,0.3879,0.1118,0.1332
+standard then scaling s1,83.5,68.5,98.1,93.5,0.3958,0.1168,0.1301
+standard then scaling s2,83.5,70.7,98.1,94.6,0.3679,0.1109,0.1309
+only thin,85.4,68.5,98.1,92.4,0.2515,0.0182,0.0212
+only blur,81.6,67.4,96.1,92.4,0.2089,0.0155,0.017
+only xtalk,81.6,67.4,97.1,92.4,0.0065,0.0033,0.0024

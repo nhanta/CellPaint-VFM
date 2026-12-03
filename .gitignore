@@ -42,6 +42,8 @@
 !/results/**/history*.json
 !/results/kaggle_step3/step3_*.csv
 !/results/kaggle_step3/analyse_step3.py
+!/results/kaggle_step4/step4_*.csv
+!/results/kaggle_step4/analyse_step4.py
 # ---------------------------------------------------------------------------
 
 # secrets

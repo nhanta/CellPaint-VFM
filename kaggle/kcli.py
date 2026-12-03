@@ -28,7 +28,7 @@ def main():
     token = env.get("KAGGLE_API_TOKEN", "")
     if not token:
         sys.exit("KAGGLE_API_TOKEN missing in .env")
-    p = subprocess.run([exe] + args, env=env, capture_output=True, text=True)
+    p = subprocess.run([exe] + args, env=env, capture_output=True, text=True, encoding="utf-8", errors="replace")
     sys.stdout.write((p.stdout + p.stderr).replace(token, "***"))
     sys.exit(p.returncode)
 
