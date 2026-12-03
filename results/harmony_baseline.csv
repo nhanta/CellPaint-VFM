@@ -1,0 +1,313 @@
+model,method,NSC,NSCB
+frozen celldino_ca_perchannel_pct_t256,raw,81.6,67.4
+frozen celldino_ca_perchannel_pct_t256,pooled TVN,97.1,92.4
+frozen celldino_ca_perchannel_pct_t256,pca50,78.6,76.1
+frozen celldino_ca_perchannel_pct_t256,harmony plate s0,76.7,67.4
+frozen celldino_ca_perchannel_pct_t256,harmony plate s1,80.6,79.3
+frozen celldino_ca_perchannel_pct_t256,harmony plate s2,77.7,70.7
+frozen celldino_ca_perchannel_pct_t256,harmony plate s3,77.7,67.4
+frozen celldino_ca_perchannel_pct_t256,harmony plate s4,77.7,67.4
+frozen celldino_ca_perchannel_pct_t256,harmony batch s0,80.6,71.7
+frozen celldino_ca_perchannel_pct_t256,harmony batch s1,77.7,78.3
+frozen celldino_ca_perchannel_pct_t256,harmony batch s2,78.6,64.1
+frozen celldino_ca_perchannel_pct_t256,harmony batch s3,77.7,63.0
+frozen celldino_ca_perchannel_pct_t256,harmony batch s4,79.6,66.3
+frozen celldino_cp_native_pct_t128,raw,68.0,59.8
+frozen celldino_cp_native_pct_t128,pooled TVN,82.5,72.8
+frozen celldino_cp_native_pct_t128,pca50,68.9,57.6
+frozen celldino_cp_native_pct_t128,harmony plate s0,70.9,54.3
+frozen celldino_cp_native_pct_t128,harmony plate s1,70.9,51.1
+frozen celldino_cp_native_pct_t128,harmony plate s2,73.8,54.3
+frozen celldino_cp_native_pct_t128,harmony plate s3,69.9,52.2
+frozen celldino_cp_native_pct_t128,harmony plate s4,70.9,53.3
+frozen celldino_cp_native_pct_t128,harmony batch s0,70.9,57.6
+frozen celldino_cp_native_pct_t128,harmony batch s1,64.1,54.3
+frozen celldino_cp_native_pct_t128,harmony batch s2,68.0,54.3
+frozen celldino_cp_native_pct_t128,harmony batch s3,72.8,55.4
+frozen celldino_cp_native_pct_t128,harmony batch s4,71.8,54.3
+frozen celldino_hpa_native_pct_t256,raw,82.5,64.1
+frozen celldino_hpa_native_pct_t256,pooled TVN,96.1,89.1
+frozen celldino_hpa_native_pct_t256,pca50,82.5,60.9
+frozen celldino_hpa_native_pct_t256,harmony plate s0,82.5,63.0
+frozen celldino_hpa_native_pct_t256,harmony plate s1,81.6,62.0
+frozen celldino_hpa_native_pct_t256,harmony plate s2,82.5,63.0
+frozen celldino_hpa_native_pct_t256,harmony plate s3,82.5,63.0
+frozen celldino_hpa_native_pct_t256,harmony plate s4,82.5,63.0
+frozen celldino_hpa_native_pct_t256,harmony batch s0,74.8,57.6
+frozen celldino_hpa_native_pct_t256,harmony batch s1,74.8,56.5
+frozen celldino_hpa_native_pct_t256,harmony batch s2,74.8,55.4
+frozen celldino_hpa_native_pct_t256,harmony batch s3,76.7,60.9
+frozen celldino_hpa_native_pct_t256,harmony batch s4,68.9,51.1
+frozen dinov3_b_perchannel_pct_t256,raw,95.1,85.9
+frozen dinov3_b_perchannel_pct_t256,pooled TVN,95.1,92.4
+frozen dinov3_b_perchannel_pct_t256,pca50,96.1,90.2
+frozen dinov3_b_perchannel_pct_t256,harmony plate s0,90.3,91.3
+frozen dinov3_b_perchannel_pct_t256,harmony plate s1,89.3,89.1
+frozen dinov3_b_perchannel_pct_t256,harmony plate s2,89.3,90.2
+frozen dinov3_b_perchannel_pct_t256,harmony plate s3,91.3,90.2
+frozen dinov3_b_perchannel_pct_t256,harmony plate s4,89.3,90.2
+frozen dinov3_b_perchannel_pct_t256,harmony batch s0,82.5,83.7
+frozen dinov3_b_perchannel_pct_t256,harmony batch s1,82.5,82.6
+frozen dinov3_b_perchannel_pct_t256,harmony batch s2,82.5,83.7
+frozen dinov3_b_perchannel_pct_t256,harmony batch s3,83.5,82.6
+frozen dinov3_b_perchannel_pct_t256,harmony batch s4,83.5,84.8
+frozen dinov3_b_rgb_pct_t256,raw,92.2,73.9
+frozen dinov3_b_rgb_pct_t256,pooled TVN,96.1,92.4
+frozen dinov3_b_rgb_pct_t256,pca50,94.2,80.4
+frozen dinov3_b_rgb_pct_t256,harmony plate s0,86.4,85.9
+frozen dinov3_b_rgb_pct_t256,harmony plate s1,87.4,82.6
+frozen dinov3_b_rgb_pct_t256,harmony plate s2,87.4,85.9
+frozen dinov3_b_rgb_pct_t256,harmony plate s3,86.4,83.7
+frozen dinov3_b_rgb_pct_t256,harmony plate s4,87.4,85.9
+frozen dinov3_b_rgb_pct_t256,harmony batch s0,80.6,78.3
+frozen dinov3_b_rgb_pct_t256,harmony batch s1,79.6,80.4
+frozen dinov3_b_rgb_pct_t256,harmony batch s2,81.6,80.4
+frozen dinov3_b_rgb_pct_t256,harmony batch s3,83.5,87.0
+frozen dinov3_b_rgb_pct_t256,harmony batch s4,81.6,81.5
+frozen dinov3_l_perchannel_pct_t256,raw,96.1,87.0
+frozen dinov3_l_perchannel_pct_t256,pooled TVN,97.1,92.4
+frozen dinov3_l_perchannel_pct_t256,pca50,97.1,91.3
+frozen dinov3_l_perchannel_pct_t256,harmony plate s0,89.3,89.1
+frozen dinov3_l_perchannel_pct_t256,harmony plate s1,91.3,90.2
+frozen dinov3_l_perchannel_pct_t256,harmony plate s2,89.3,89.1
+frozen dinov3_l_perchannel_pct_t256,harmony plate s3,89.3,89.1
+frozen dinov3_l_perchannel_pct_t256,harmony plate s4,90.3,89.1
+frozen dinov3_l_perchannel_pct_t256,harmony batch s0,82.5,85.9
+frozen dinov3_l_perchannel_pct_t256,harmony batch s1,80.6,82.6
+frozen dinov3_l_perchannel_pct_t256,harmony batch s2,82.5,85.9
+frozen dinov3_l_perchannel_pct_t256,harmony batch s3,82.5,83.7
+frozen dinov3_l_perchannel_pct_t256,harmony batch s4,81.6,82.6
+frozen dinov3_l_rgb_pct_t256,raw,95.1,80.4
+frozen dinov3_l_rgb_pct_t256,pooled TVN,97.1,93.5
+frozen dinov3_l_rgb_pct_t256,pca50,94.2,82.6
+frozen dinov3_l_rgb_pct_t256,harmony plate s0,91.3,84.8
+frozen dinov3_l_rgb_pct_t256,harmony plate s1,91.3,84.8
+frozen dinov3_l_rgb_pct_t256,harmony plate s2,91.3,84.8
+frozen dinov3_l_rgb_pct_t256,harmony plate s3,90.3,84.8
+frozen dinov3_l_rgb_pct_t256,harmony plate s4,91.3,83.7
+frozen dinov3_l_rgb_pct_t256,harmony batch s0,83.5,78.3
+frozen dinov3_l_rgb_pct_t256,harmony batch s1,83.5,80.4
+frozen dinov3_l_rgb_pct_t256,harmony batch s2,81.6,75.0
+frozen dinov3_l_rgb_pct_t256,harmony batch s3,80.6,75.0
+frozen dinov3_l_rgb_pct_t256,harmony batch s4,82.5,76.1
+frozen dinov3_s_perchannel_pct_t256,raw,95.1,85.9
+frozen dinov3_s_perchannel_pct_t256,pooled TVN,94.2,91.3
+frozen dinov3_s_perchannel_pct_t256,pca50,97.1,91.3
+frozen dinov3_s_perchannel_pct_t256,harmony plate s0,92.2,91.3
+frozen dinov3_s_perchannel_pct_t256,harmony plate s1,92.2,91.3
+frozen dinov3_s_perchannel_pct_t256,harmony plate s2,92.2,91.3
+frozen dinov3_s_perchannel_pct_t256,harmony plate s3,92.2,91.3
+frozen dinov3_s_perchannel_pct_t256,harmony plate s4,92.2,91.3
+frozen dinov3_s_perchannel_pct_t256,harmony batch s0,86.4,90.2
+frozen dinov3_s_perchannel_pct_t256,harmony batch s1,85.4,88.0
+frozen dinov3_s_perchannel_pct_t256,harmony batch s2,83.5,87.0
+frozen dinov3_s_perchannel_pct_t256,harmony batch s3,88.3,90.2
+frozen dinov3_s_perchannel_pct_t256,harmony batch s4,86.4,87.0
+frozen dinov3_s_rgb_pct_t256,raw,91.3,76.1
+frozen dinov3_s_rgb_pct_t256,pooled TVN,96.1,90.2
+frozen dinov3_s_rgb_pct_t256,pca50,90.3,80.4
+frozen dinov3_s_rgb_pct_t256,harmony plate s0,87.4,84.8
+frozen dinov3_s_rgb_pct_t256,harmony plate s1,88.3,84.8
+frozen dinov3_s_rgb_pct_t256,harmony plate s2,87.4,84.8
+frozen dinov3_s_rgb_pct_t256,harmony plate s3,88.3,84.8
+frozen dinov3_s_rgb_pct_t256,harmony plate s4,86.4,84.8
+frozen dinov3_s_rgb_pct_t256,harmony batch s0,80.6,78.3
+frozen dinov3_s_rgb_pct_t256,harmony batch s1,79.6,70.7
+frozen dinov3_s_rgb_pct_t256,harmony batch s2,80.6,75.0
+frozen dinov3_s_rgb_pct_t256,harmony batch s3,78.6,75.0
+frozen dinov3_s_rgb_pct_t256,harmony batch s4,76.7,73.9
+frozen openphenom_native_pct_t256,raw,60.2,52.2
+frozen openphenom_native_pct_t256,pooled TVN,85.4,76.1
+frozen openphenom_native_pct_t256,pca50,64.1,57.6
+frozen openphenom_native_pct_t256,harmony plate s0,65.0,60.9
+frozen openphenom_native_pct_t256,harmony plate s1,68.9,59.8
+frozen openphenom_native_pct_t256,harmony plate s2,68.0,58.7
+frozen openphenom_native_pct_t256,harmony plate s3,68.0,59.8
+frozen openphenom_native_pct_t256,harmony plate s4,68.0,58.7
+frozen openphenom_native_pct_t256,harmony batch s0,68.9,55.4
+frozen openphenom_native_pct_t256,harmony batch s1,67.0,54.3
+frozen openphenom_native_pct_t256,harmony batch s2,68.0,55.4
+frozen openphenom_native_pct_t256,harmony batch s3,64.1,57.6
+frozen openphenom_native_pct_t256,harmony batch s4,68.0,55.4
+frozen dinov2_b_perchannel_pct_t256,raw,96.1,85.9
+frozen dinov2_b_perchannel_pct_t256,pooled TVN,95.1,91.3
+frozen dinov2_b_perchannel_pct_t256,pca50,96.1,90.2
+frozen dinov2_b_perchannel_pct_t256,harmony plate s0,89.3,89.1
+frozen dinov2_b_perchannel_pct_t256,harmony plate s1,91.3,91.3
+frozen dinov2_b_perchannel_pct_t256,harmony plate s2,90.3,90.2
+frozen dinov2_b_perchannel_pct_t256,harmony plate s3,91.3,91.3
+frozen dinov2_b_perchannel_pct_t256,harmony plate s4,90.3,90.2
+frozen dinov2_b_perchannel_pct_t256,harmony batch s0,83.5,85.9
+frozen dinov2_b_perchannel_pct_t256,harmony batch s1,85.4,87.0
+frozen dinov2_b_perchannel_pct_t256,harmony batch s2,83.5,85.9
+frozen dinov2_b_perchannel_pct_t256,harmony batch s3,85.4,87.0
+frozen dinov2_b_perchannel_pct_t256,harmony batch s4,84.5,85.9
+frozen dinov2_b_rgb_pct_t256,raw,94.2,78.3
+frozen dinov2_b_rgb_pct_t256,pooled TVN,94.2,89.1
+frozen dinov2_b_rgb_pct_t256,pca50,94.2,83.7
+frozen dinov2_b_rgb_pct_t256,harmony plate s0,86.4,82.6
+frozen dinov2_b_rgb_pct_t256,harmony plate s1,88.3,84.8
+frozen dinov2_b_rgb_pct_t256,harmony plate s2,87.4,83.7
+frozen dinov2_b_rgb_pct_t256,harmony plate s3,86.4,82.6
+frozen dinov2_b_rgb_pct_t256,harmony plate s4,85.4,81.5
+frozen dinov2_b_rgb_pct_t256,harmony batch s0,77.7,70.7
+frozen dinov2_b_rgb_pct_t256,harmony batch s1,77.7,70.7
+frozen dinov2_b_rgb_pct_t256,harmony batch s2,74.8,69.6
+frozen dinov2_b_rgb_pct_t256,harmony batch s3,77.7,70.7
+frozen dinov2_b_rgb_pct_t256,harmony batch s4,77.7,70.7
+frozen dinov2_l_perchannel_pct_t256,raw,95.1,85.9
+frozen dinov2_l_perchannel_pct_t256,pooled TVN,95.1,91.3
+frozen dinov2_l_perchannel_pct_t256,pca50,96.1,91.3
+frozen dinov2_l_perchannel_pct_t256,harmony plate s0,91.3,89.1
+frozen dinov2_l_perchannel_pct_t256,harmony plate s1,92.2,90.2
+frozen dinov2_l_perchannel_pct_t256,harmony plate s2,92.2,90.2
+frozen dinov2_l_perchannel_pct_t256,harmony plate s3,91.3,90.2
+frozen dinov2_l_perchannel_pct_t256,harmony plate s4,90.3,89.1
+frozen dinov2_l_perchannel_pct_t256,harmony batch s0,85.4,87.0
+frozen dinov2_l_perchannel_pct_t256,harmony batch s1,83.5,85.9
+frozen dinov2_l_perchannel_pct_t256,harmony batch s2,84.5,85.9
+frozen dinov2_l_perchannel_pct_t256,harmony batch s3,86.4,87.0
+frozen dinov2_l_perchannel_pct_t256,harmony batch s4,84.5,87.0
+frozen dinov2_l_rgb_pct_t256,raw,91.3,73.9
+frozen dinov2_l_rgb_pct_t256,pooled TVN,95.1,88.0
+frozen dinov2_l_rgb_pct_t256,pca50,90.3,76.1
+frozen dinov2_l_rgb_pct_t256,harmony plate s0,86.4,79.3
+frozen dinov2_l_rgb_pct_t256,harmony plate s1,84.5,75.0
+frozen dinov2_l_rgb_pct_t256,harmony plate s2,85.4,76.1
+frozen dinov2_l_rgb_pct_t256,harmony plate s3,87.4,80.4
+frozen dinov2_l_rgb_pct_t256,harmony plate s4,85.4,77.2
+frozen dinov2_l_rgb_pct_t256,harmony batch s0,74.8,65.2
+frozen dinov2_l_rgb_pct_t256,harmony batch s1,74.8,69.6
+frozen dinov2_l_rgb_pct_t256,harmony batch s2,74.8,69.6
+frozen dinov2_l_rgb_pct_t256,harmony batch s3,74.8,67.4
+frozen dinov2_l_rgb_pct_t256,harmony batch s4,70.9,63.0
+frozen dinov2_s_perchannel_pct_t256,raw,96.1,81.5
+frozen dinov2_s_perchannel_pct_t256,pooled TVN,94.2,91.3
+frozen dinov2_s_perchannel_pct_t256,pca50,96.1,89.1
+frozen dinov2_s_perchannel_pct_t256,harmony plate s0,91.3,90.2
+frozen dinov2_s_perchannel_pct_t256,harmony plate s1,91.3,90.2
+frozen dinov2_s_perchannel_pct_t256,harmony plate s2,90.3,89.1
+frozen dinov2_s_perchannel_pct_t256,harmony plate s3,92.2,91.3
+frozen dinov2_s_perchannel_pct_t256,harmony plate s4,91.3,90.2
+frozen dinov2_s_perchannel_pct_t256,harmony batch s0,87.4,88.0
+frozen dinov2_s_perchannel_pct_t256,harmony batch s1,90.3,88.0
+frozen dinov2_s_perchannel_pct_t256,harmony batch s2,87.4,88.0
+frozen dinov2_s_perchannel_pct_t256,harmony batch s3,88.3,88.0
+frozen dinov2_s_perchannel_pct_t256,harmony batch s4,89.3,88.0
+frozen dinov2_s_rgb_pct_t256,raw,90.3,72.8
+frozen dinov2_s_rgb_pct_t256,pooled TVN,97.1,91.3
+frozen dinov2_s_rgb_pct_t256,pca50,91.3,77.2
+frozen dinov2_s_rgb_pct_t256,harmony plate s0,86.4,77.2
+frozen dinov2_s_rgb_pct_t256,harmony plate s1,86.4,77.2
+frozen dinov2_s_rgb_pct_t256,harmony plate s2,86.4,78.3
+frozen dinov2_s_rgb_pct_t256,harmony plate s3,84.5,77.2
+frozen dinov2_s_rgb_pct_t256,harmony plate s4,87.4,78.3
+frozen dinov2_s_rgb_pct_t256,harmony batch s0,83.5,77.2
+frozen dinov2_s_rgb_pct_t256,harmony batch s1,81.6,72.8
+frozen dinov2_s_rgb_pct_t256,harmony batch s2,83.5,76.1
+frozen dinov2_s_rgb_pct_t256,harmony batch s3,78.6,68.5
+frozen dinov2_s_rgb_pct_t256,harmony batch s4,82.5,73.9
+frozen resnet50_in1k_perchannel_pct_t256,raw,91.3,76.1
+frozen resnet50_in1k_perchannel_pct_t256,pooled TVN,97.1,92.4
+frozen resnet50_in1k_perchannel_pct_t256,pca50,93.2,82.6
+frozen resnet50_in1k_perchannel_pct_t256,harmony plate s0,83.5,73.9
+frozen resnet50_in1k_perchannel_pct_t256,harmony plate s1,84.5,75.0
+frozen resnet50_in1k_perchannel_pct_t256,harmony plate s2,84.5,75.0
+frozen resnet50_in1k_perchannel_pct_t256,harmony plate s3,84.5,75.0
+frozen resnet50_in1k_perchannel_pct_t256,harmony plate s4,85.4,75.0
+frozen resnet50_in1k_perchannel_pct_t256,harmony batch s0,75.7,64.1
+frozen resnet50_in1k_perchannel_pct_t256,harmony batch s1,84.5,72.8
+frozen resnet50_in1k_perchannel_pct_t256,harmony batch s2,85.4,75.0
+frozen resnet50_in1k_perchannel_pct_t256,harmony batch s3,84.5,77.2
+frozen resnet50_in1k_perchannel_pct_t256,harmony batch s4,85.4,77.2
+frozen resnet50_in1k_rgb_pct_t256,raw,89.3,67.4
+frozen resnet50_in1k_rgb_pct_t256,pooled TVN,92.2,85.9
+frozen resnet50_in1k_rgb_pct_t256,pca50,90.3,68.5
+frozen resnet50_in1k_rgb_pct_t256,harmony plate s0,81.6,67.4
+frozen resnet50_in1k_rgb_pct_t256,harmony plate s1,82.5,68.5
+frozen resnet50_in1k_rgb_pct_t256,harmony plate s2,83.5,68.5
+frozen resnet50_in1k_rgb_pct_t256,harmony plate s3,83.5,68.5
+frozen resnet50_in1k_rgb_pct_t256,harmony plate s4,82.5,66.3
+frozen resnet50_in1k_rgb_pct_t256,harmony batch s0,74.8,63.0
+frozen resnet50_in1k_rgb_pct_t256,harmony batch s1,75.7,63.0
+frozen resnet50_in1k_rgb_pct_t256,harmony batch s2,76.7,65.2
+frozen resnet50_in1k_rgb_pct_t256,harmony batch s3,76.7,66.3
+frozen resnet50_in1k_rgb_pct_t256,harmony batch s4,74.8,66.3
+re-imaging v2,raw,90.3,72.8
+re-imaging v2,pooled TVN,98.1,94.6
+re-imaging v2,pca50,91.3,81.5
+re-imaging v2,harmony plate s0,86.4,87.0
+re-imaging v2,harmony plate s1,87.4,87.0
+re-imaging v2,harmony plate s2,87.4,87.0
+re-imaging v2,harmony plate s3,86.4,87.0
+re-imaging v2,harmony plate s4,86.4,87.0
+re-imaging v2,harmony batch s0,79.6,79.3
+re-imaging v2,harmony batch s1,80.6,80.4
+re-imaging v2,harmony batch s2,81.6,80.4
+re-imaging v2,harmony batch s3,80.6,80.4
+re-imaging v2,harmony batch s4,80.6,80.4
+standard v2,raw,83.5,69.6
+standard v2,pooled TVN,98.1,94.6
+standard v2,pca50,80.6,75.0
+standard v2,harmony plate s0,80.6,72.8
+standard v2,harmony plate s1,78.6,68.5
+standard v2,harmony plate s2,78.6,69.6
+standard v2,harmony plate s3,79.6,68.5
+standard v2,harmony plate s4,78.6,68.5
+standard v2,harmony batch s0,80.6,72.8
+standard v2,harmony batch s1,79.6,71.7
+standard v2,harmony batch s2,81.6,71.7
+standard v2,harmony batch s3,79.6,68.5
+standard v2,harmony batch s4,79.6,70.7
+re-imaging s1,raw,90.3,72.8
+re-imaging s1,pooled TVN,98.1,94.6
+re-imaging s1,pca50,91.3,81.5
+re-imaging s1,harmony plate s0,87.4,87.0
+re-imaging s1,harmony plate s1,86.4,87.0
+re-imaging s1,harmony plate s2,88.3,88.0
+re-imaging s1,harmony plate s3,85.4,87.0
+re-imaging s1,harmony plate s4,86.4,87.0
+re-imaging s1,harmony batch s0,80.6,80.4
+re-imaging s1,harmony batch s1,80.6,81.5
+re-imaging s1,harmony batch s2,80.6,80.4
+re-imaging s1,harmony batch s3,78.6,79.3
+re-imaging s1,harmony batch s4,79.6,79.3
+standard s1,raw,83.5,69.6
+standard s1,pooled TVN,98.1,93.5
+standard s1,pca50,80.6,75.0
+standard s1,harmony plate s0,76.7,69.6
+standard s1,harmony plate s1,80.6,72.8
+standard s1,harmony plate s2,79.6,67.4
+standard s1,harmony plate s3,77.7,66.3
+standard s1,harmony plate s4,78.6,67.4
+standard s1,harmony batch s0,78.6,64.1
+standard s1,harmony batch s1,77.7,77.2
+standard s1,harmony batch s2,77.7,70.7
+standard s1,harmony batch s3,77.7,63.0
+standard s1,harmony batch s4,78.6,67.4
+re-imaging s2,raw,91.3,72.8
+re-imaging s2,pooled TVN,98.1,94.6
+re-imaging s2,pca50,91.3,83.7
+re-imaging s2,harmony plate s0,87.4,87.0
+re-imaging s2,harmony plate s1,86.4,87.0
+re-imaging s2,harmony plate s2,87.4,87.0
+re-imaging s2,harmony plate s3,86.4,87.0
+re-imaging s2,harmony plate s4,87.4,87.0
+re-imaging s2,harmony batch s0,79.6,79.3
+re-imaging s2,harmony batch s1,79.6,79.3
+re-imaging s2,harmony batch s2,80.6,81.5
+re-imaging s2,harmony batch s3,80.6,80.4
+re-imaging s2,harmony batch s4,81.6,81.5
+standard s2,raw,83.5,70.7
+standard s2,pooled TVN,98.1,94.6
+standard s2,pca50,80.6,75.0
+standard s2,harmony plate s0,78.6,69.6
+standard s2,harmony plate s1,78.6,65.2
+standard s2,harmony plate s2,77.7,67.4
+standard s2,harmony plate s3,81.6,81.5
+standard s2,harmony plate s4,79.6,68.5
+standard s2,harmony batch s0,81.6,71.7
+standard s2,harmony batch s1,79.6,69.6
+standard s2,harmony batch s2,80.6,70.7
+standard s2,harmony batch s3,76.7,73.9
+standard s2,harmony batch s4,80.6,69.6

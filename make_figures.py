@@ -43,7 +43,7 @@ T = {
     "raw": ("Raw", "Thô"),
     "tvn": ("Pooled TVN", "TVN gộp"),
     "acc": ("MoA accuracy (%)", "Độ chính xác MoA (%)"),
-    "nat_c": ("natural image, colour", "ảnh tự nhiên, màu"),
+    "nat_c": ("natural image, color", "ảnh tự nhiên, màu"),
     "nat_p": ("natural image, per-channel", "ảnh tự nhiên, từng kênh"),
     "cell": ("cell-specific", "chuyên cho tế bào"),
     "dinov2": ("DINOv2 B/14 per-channel", "DINOv2 B/14 từng kênh"),

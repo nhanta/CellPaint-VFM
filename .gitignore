@@ -36,6 +36,7 @@
 !/results/cluster_stats.csv
 !/results/limited_controls*.csv
 !/results/jump_test_*.csv
+!/results/harmony_baseline*.csv
 !/results/**/*_pred.csv
 !/results/**/summary*.csv
 !/results/**/calib.csv
