@@ -27,7 +27,7 @@ MoA accuracy (percent) of the channel-adaptive Cell-DINO model on BBBC021 (Table
 | Fine-tuned, standard augmentations | 83.5 | 69.9 | 98.1 | 94.2 | 59.8 |
 | **Fine-tuned, re-imaging** | **90.6** | **72.8** | 98.1 | 94.6 | **57.1** |
 
-- With raw profiles, fine-tuning with re-imaging raises NSC accuracy from 81.6% to 90.6%. It beats fine-tuning with standard augmentations in all three runs (exact McNemar test, p ≤ 0.016). The DMSO embeddings also carry less plate information (plate probe; chance level 1.8%).
+- With raw profiles, fine-tuning with re-imaging raises NSC accuracy from 81.6% to 90.6%. It beats fine-tuning with standard augmentations in all three runs (exact McNemar test, p ≤ 0.016). The DMSO embeddings also carry less plate information (plate probe; chance level 1.8%). The 9 or 10 treatments corrected relative to the frozen model belong to three or four compounds (six are the six concentrations of AZ-A), so at the level of compounds the gain is not significant (`results/cluster_stats.csv`).
 - With three times as many training tiles, or with 23 instead of 8 training plates, accuracy differs from the original set by at most one treatment.
 - Per-plate intensity scaling barely changes the embeddings of the cell-specific models, and it does not significantly improve any of the four frozen models tested. Gain, offset and photon budget act on the expected image as a per-channel affine map. The per-tile standardisation of these models already removes such a map.
 - Normalising against the DMSO control wells (pooled TVN) brings the frozen and fine-tuned models to similar NSC accuracy (97.1–98.1%). After this normalisation, fine-tuning gave no significant further gain on BBBC021.
@@ -80,6 +80,7 @@ Every accuracy in the manuscript can be recomputed from the per-treatment predic
 | `results/leak_all_local.csv` | plate and batch probe of every Cell-DINO CA embedding, computed on one machine | Tables 2 and 4 (lower block) |
 | `results/perplate_std_check.csv`, `results/nonlinear_probe_check.csv`, `results/thinning_correlation.json` | checks quoted in the text | Sections 2.7, 3.3, 3.4 |
 | `results/paper_stats.csv` | paired tests quoted in the text | |
+| `results/cluster_stats.csv` | the same comparisons at the level of compounds (sign-flip test, bootstrap over compounds) | Sections 2.6, 3.1, 3.4 |
 
 Folder and file names follow the order in which the experiments were run. They map to the manuscript as follows.
 
@@ -111,6 +112,7 @@ python paper_stats.py                              # all paired McNemar tests ->
 python results/kaggle_step3/analyse_step3.py       # Table 2 -> step3_summary.csv, step3_mcnemar.csv
 python overlap_tvn_finetune.py                     # Section 3.1: treatments corrected by fine-tuning and by pooled TVN
 python exclude_shared_compounds.py                 # Section 3.1: without the 5 compounds shared with JUMP
+python cluster_stats.py                            # Sections 2.6, 3.1, 3.4: every comparison repeated at the level of compounds
 python compare.py A_nsc_pred.csv B_nsc_pred.csv    # exact McNemar test between any two configurations
 ```
 

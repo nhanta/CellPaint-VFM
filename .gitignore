@@ -33,6 +33,7 @@
 !/results/predictions_openphenom.md
 !/results/PROVENANCE_openphenom.md
 !/results/paper_stats.csv
+!/results/cluster_stats.csv
 !/results/**/*_pred.csv
 !/results/**/summary*.csv
 !/results/**/calib.csv
