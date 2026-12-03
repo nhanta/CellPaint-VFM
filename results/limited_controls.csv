@@ -1,0 +1,778 @@
+scenario,run,NSC,NSCB
+"pooled TVN (all 330 DMSO wells, as in the paper)",frozen,97.1,92.4
+"pooled TVN (all 330 DMSO wells, as in the paper)",reimaging_s0,98.1,94.6
+"pooled TVN (all 330 DMSO wells, as in the paper)",reimaging_s1,98.1,94.6
+"pooled TVN (all 330 DMSO wells, as in the paper)",reimaging_s2,98.1,94.6
+"pooled TVN (all 330 DMSO wells, as in the paper)",standard_s0,98.1,94.6
+"pooled TVN (all 330 DMSO wells, as in the paper)",standard_s1,98.1,93.5
+"pooled TVN (all 330 DMSO wells, as in the paper)",standard_s2,98.1,94.6
+one_batch Week1,frozen,87.4,78.3
+one_batch Week1,reimaging_s0,93.2,89.1
+one_batch Week1,reimaging_s1,93.2,89.1
+one_batch Week1,reimaging_s2,93.2,89.1
+one_batch Week1,standard_s0,87.4,79.3
+one_batch Week1,standard_s1,87.4,79.3
+one_batch Week1,standard_s2,87.4,80.4
+one_batch Week2,frozen,94.2,87.0
+one_batch Week2,reimaging_s0,95.1,89.1
+one_batch Week2,reimaging_s1,96.1,90.2
+one_batch Week2,reimaging_s2,96.1,90.2
+one_batch Week2,standard_s0,92.2,84.8
+one_batch Week2,standard_s1,92.2,85.9
+one_batch Week2,standard_s2,92.2,85.9
+one_batch Week3,frozen,93.2,88.0
+one_batch Week3,reimaging_s0,95.1,89.1
+one_batch Week3,reimaging_s1,95.1,89.1
+one_batch Week3,reimaging_s2,95.1,89.1
+one_batch Week3,standard_s0,91.3,87.0
+one_batch Week3,standard_s1,93.2,89.1
+one_batch Week3,standard_s2,93.2,88.0
+one_batch Week4,frozen,94.2,91.3
+one_batch Week4,reimaging_s0,94.2,89.1
+one_batch Week4,reimaging_s1,94.2,89.1
+one_batch Week4,reimaging_s2,94.2,89.1
+one_batch Week4,standard_s0,93.2,88.0
+one_batch Week4,standard_s1,93.2,89.1
+one_batch Week4,standard_s2,93.2,88.0
+one_batch Week5,frozen,96.1,92.4
+one_batch Week5,reimaging_s0,98.1,91.3
+one_batch Week5,reimaging_s1,98.1,91.3
+one_batch Week5,reimaging_s2,98.1,92.4
+one_batch Week5,standard_s0,94.2,88.0
+one_batch Week5,standard_s1,95.1,89.1
+one_batch Week5,standard_s2,96.1,90.2
+one_batch Week6,frozen,91.3,91.3
+one_batch Week6,reimaging_s0,97.1,92.4
+one_batch Week6,reimaging_s1,97.1,92.4
+one_batch Week6,reimaging_s2,97.1,92.4
+one_batch Week6,standard_s0,87.4,88.0
+one_batch Week6,standard_s1,89.3,88.0
+one_batch Week6,standard_s2,87.4,88.0
+one_batch Week7,frozen,90.3,84.8
+one_batch Week7,reimaging_s0,91.3,88.0
+one_batch Week7,reimaging_s1,91.3,88.0
+one_batch Week7,reimaging_s2,92.2,88.0
+one_batch Week7,standard_s0,87.4,82.6
+one_batch Week7,standard_s1,87.4,84.8
+one_batch Week7,standard_s2,87.4,83.7
+one_batch Week8,frozen,85.4,77.2
+one_batch Week8,reimaging_s0,89.3,80.4
+one_batch Week8,reimaging_s1,89.3,80.4
+one_batch Week8,reimaging_s2,89.3,81.5
+one_batch Week8,standard_s0,85.4,78.3
+one_batch Week8,standard_s1,84.5,75.0
+one_batch Week8,standard_s2,84.5,78.3
+one_batch Week9,frozen,82.5,77.2
+one_batch Week9,reimaging_s0,92.2,84.8
+one_batch Week9,reimaging_s1,91.3,84.8
+one_batch Week9,reimaging_s2,92.2,84.8
+one_batch Week9,standard_s0,80.6,73.9
+one_batch Week9,standard_s1,81.6,75.0
+one_batch Week9,standard_s2,81.6,75.0
+one_batch Week10,frozen,86.4,77.2
+one_batch Week10,reimaging_s0,92.2,85.9
+one_batch Week10,reimaging_s1,92.2,87.0
+one_batch Week10,reimaging_s2,92.2,87.0
+one_batch Week10,standard_s0,86.4,75.0
+one_batch Week10,standard_s1,88.3,77.2
+one_batch Week10,standard_s2,87.4,78.3
+k_dmso centre k=1 draw0,frozen,76.7,58.7
+k_dmso centre k=1 draw0,reimaging_s0,86.4,64.1
+k_dmso centre k=1 draw0,reimaging_s1,86.4,64.1
+k_dmso centre k=1 draw0,reimaging_s2,86.4,64.1
+k_dmso centre k=1 draw0,standard_s0,76.7,57.6
+k_dmso centre k=1 draw0,standard_s1,76.7,57.6
+k_dmso centre k=1 draw0,standard_s2,76.7,57.6
+k_dmso centre k=1 draw1,frozen,65.0,62.0
+k_dmso centre k=1 draw1,reimaging_s0,70.9,60.9
+k_dmso centre k=1 draw1,reimaging_s1,70.9,58.7
+k_dmso centre k=1 draw1,reimaging_s2,70.9,59.8
+k_dmso centre k=1 draw1,standard_s0,66.0,54.3
+k_dmso centre k=1 draw1,standard_s1,66.0,53.3
+k_dmso centre k=1 draw1,standard_s2,66.0,55.4
+k_dmso centre k=1 draw2,frozen,82.5,57.6
+k_dmso centre k=1 draw2,reimaging_s0,87.4,57.6
+k_dmso centre k=1 draw2,reimaging_s1,87.4,57.6
+k_dmso centre k=1 draw2,reimaging_s2,87.4,57.6
+k_dmso centre k=1 draw2,standard_s0,83.5,55.4
+k_dmso centre k=1 draw2,standard_s1,82.5,55.4
+k_dmso centre k=1 draw2,standard_s2,82.5,55.4
+k_dmso centre k=1 draw3,frozen,76.7,69.6
+k_dmso centre k=1 draw3,reimaging_s0,76.7,71.7
+k_dmso centre k=1 draw3,reimaging_s1,78.6,72.8
+k_dmso centre k=1 draw3,reimaging_s2,78.6,75.0
+k_dmso centre k=1 draw3,standard_s0,78.6,69.6
+k_dmso centre k=1 draw3,standard_s1,78.6,69.6
+k_dmso centre k=1 draw3,standard_s2,78.6,68.5
+k_dmso centre k=1 draw4,frozen,80.6,63.0
+k_dmso centre k=1 draw4,reimaging_s0,86.4,73.9
+k_dmso centre k=1 draw4,reimaging_s1,87.4,76.1
+k_dmso centre k=1 draw4,reimaging_s2,87.4,75.0
+k_dmso centre k=1 draw4,standard_s0,80.6,58.7
+k_dmso centre k=1 draw4,standard_s1,81.6,59.8
+k_dmso centre k=1 draw4,standard_s2,81.6,60.9
+k_dmso centre k=1 draw5,frozen,77.7,65.2
+k_dmso centre k=1 draw5,reimaging_s0,83.5,67.4
+k_dmso centre k=1 draw5,reimaging_s1,85.4,69.6
+k_dmso centre k=1 draw5,reimaging_s2,85.4,69.6
+k_dmso centre k=1 draw5,standard_s0,76.7,63.0
+k_dmso centre k=1 draw5,standard_s1,76.7,63.0
+k_dmso centre k=1 draw5,standard_s2,76.7,64.1
+k_dmso centre k=1 draw6,frozen,79.6,63.0
+k_dmso centre k=1 draw6,reimaging_s0,82.5,71.7
+k_dmso centre k=1 draw6,reimaging_s1,81.6,70.7
+k_dmso centre k=1 draw6,reimaging_s2,81.6,70.7
+k_dmso centre k=1 draw6,standard_s0,78.6,65.2
+k_dmso centre k=1 draw6,standard_s1,77.7,65.2
+k_dmso centre k=1 draw6,standard_s2,78.6,65.2
+k_dmso centre k=1 draw7,frozen,80.6,58.7
+k_dmso centre k=1 draw7,reimaging_s0,86.4,59.8
+k_dmso centre k=1 draw7,reimaging_s1,86.4,59.8
+k_dmso centre k=1 draw7,reimaging_s2,86.4,59.8
+k_dmso centre k=1 draw7,standard_s0,80.6,57.6
+k_dmso centre k=1 draw7,standard_s1,79.6,55.4
+k_dmso centre k=1 draw7,standard_s2,79.6,56.5
+k_dmso centre k=1 draw8,frozen,81.6,71.7
+k_dmso centre k=1 draw8,reimaging_s0,85.4,76.1
+k_dmso centre k=1 draw8,reimaging_s1,84.5,75.0
+k_dmso centre k=1 draw8,reimaging_s2,84.5,75.0
+k_dmso centre k=1 draw8,standard_s0,80.6,68.5
+k_dmso centre k=1 draw8,standard_s1,80.6,66.3
+k_dmso centre k=1 draw8,standard_s2,80.6,68.5
+k_dmso centre k=1 draw9,frozen,68.9,59.8
+k_dmso centre k=1 draw9,reimaging_s0,72.8,63.0
+k_dmso centre k=1 draw9,reimaging_s1,73.8,63.0
+k_dmso centre k=1 draw9,reimaging_s2,73.8,64.1
+k_dmso centre k=1 draw9,standard_s0,68.9,57.6
+k_dmso centre k=1 draw9,standard_s1,69.9,58.7
+k_dmso centre k=1 draw9,standard_s2,68.9,58.7
+k_dmso centre k=1 draw10,frozen,79.6,64.1
+k_dmso centre k=1 draw10,reimaging_s0,84.5,69.6
+k_dmso centre k=1 draw10,reimaging_s1,84.5,68.5
+k_dmso centre k=1 draw10,reimaging_s2,83.5,67.4
+k_dmso centre k=1 draw10,standard_s0,77.7,59.8
+k_dmso centre k=1 draw10,standard_s1,77.7,60.9
+k_dmso centre k=1 draw10,standard_s2,77.7,60.9
+k_dmso centre k=1 draw11,frozen,68.9,64.1
+k_dmso centre k=1 draw11,reimaging_s0,74.8,71.7
+k_dmso centre k=1 draw11,reimaging_s1,75.7,72.8
+k_dmso centre k=1 draw11,reimaging_s2,74.8,71.7
+k_dmso centre k=1 draw11,standard_s0,67.0,64.1
+k_dmso centre k=1 draw11,standard_s1,67.0,65.2
+k_dmso centre k=1 draw11,standard_s2,67.0,64.1
+k_dmso centre k=1 draw12,frozen,78.6,64.1
+k_dmso centre k=1 draw12,reimaging_s0,84.5,68.5
+k_dmso centre k=1 draw12,reimaging_s1,84.5,68.5
+k_dmso centre k=1 draw12,reimaging_s2,84.5,68.5
+k_dmso centre k=1 draw12,standard_s0,75.7,63.0
+k_dmso centre k=1 draw12,standard_s1,76.7,63.0
+k_dmso centre k=1 draw12,standard_s2,76.7,64.1
+k_dmso centre k=1 draw13,frozen,81.6,63.0
+k_dmso centre k=1 draw13,reimaging_s0,81.6,68.5
+k_dmso centre k=1 draw13,reimaging_s1,81.6,69.6
+k_dmso centre k=1 draw13,reimaging_s2,81.6,69.6
+k_dmso centre k=1 draw13,standard_s0,81.6,65.2
+k_dmso centre k=1 draw13,standard_s1,81.6,64.1
+k_dmso centre k=1 draw13,standard_s2,81.6,65.2
+k_dmso centre k=1 draw14,frozen,70.9,60.9
+k_dmso centre k=1 draw14,reimaging_s0,69.9,63.0
+k_dmso centre k=1 draw14,reimaging_s1,69.9,63.0
+k_dmso centre k=1 draw14,reimaging_s2,69.9,63.0
+k_dmso centre k=1 draw14,standard_s0,71.8,60.9
+k_dmso centre k=1 draw14,standard_s1,71.8,60.9
+k_dmso centre k=1 draw14,standard_s2,71.8,60.9
+k_dmso centre k=1 draw15,frozen,77.7,59.8
+k_dmso centre k=1 draw15,reimaging_s0,83.5,60.9
+k_dmso centre k=1 draw15,reimaging_s1,83.5,60.9
+k_dmso centre k=1 draw15,reimaging_s2,83.5,60.9
+k_dmso centre k=1 draw15,standard_s0,76.7,56.5
+k_dmso centre k=1 draw15,standard_s1,77.7,57.6
+k_dmso centre k=1 draw15,standard_s2,77.7,57.6
+k_dmso centre k=1 draw16,frozen,75.7,75.0
+k_dmso centre k=1 draw16,reimaging_s0,77.7,72.8
+k_dmso centre k=1 draw16,reimaging_s1,78.6,73.9
+k_dmso centre k=1 draw16,reimaging_s2,78.6,72.8
+k_dmso centre k=1 draw16,standard_s0,76.7,73.9
+k_dmso centre k=1 draw16,standard_s1,76.7,73.9
+k_dmso centre k=1 draw16,standard_s2,75.7,73.9
+k_dmso centre k=1 draw17,frozen,75.7,65.2
+k_dmso centre k=1 draw17,reimaging_s0,78.6,67.4
+k_dmso centre k=1 draw17,reimaging_s1,78.6,66.3
+k_dmso centre k=1 draw17,reimaging_s2,78.6,66.3
+k_dmso centre k=1 draw17,standard_s0,74.8,62.0
+k_dmso centre k=1 draw17,standard_s1,75.7,63.0
+k_dmso centre k=1 draw17,standard_s2,74.8,62.0
+k_dmso centre k=1 draw18,frozen,71.8,57.6
+k_dmso centre k=1 draw18,reimaging_s0,78.6,65.2
+k_dmso centre k=1 draw18,reimaging_s1,79.6,66.3
+k_dmso centre k=1 draw18,reimaging_s2,80.6,67.4
+k_dmso centre k=1 draw18,standard_s0,74.8,62.0
+k_dmso centre k=1 draw18,standard_s1,74.8,62.0
+k_dmso centre k=1 draw18,standard_s2,74.8,62.0
+k_dmso centre k=1 draw19,frozen,76.7,62.0
+k_dmso centre k=1 draw19,reimaging_s0,73.8,64.1
+k_dmso centre k=1 draw19,reimaging_s1,73.8,63.0
+k_dmso centre k=1 draw19,reimaging_s2,73.8,64.1
+k_dmso centre k=1 draw19,standard_s0,73.8,55.4
+k_dmso centre k=1 draw19,standard_s1,73.8,58.7
+k_dmso centre k=1 draw19,standard_s2,73.8,57.6
+k_dmso centre k=2 draw0,frozen,79.6,63.0
+k_dmso centre k=2 draw0,reimaging_s0,81.6,71.7
+k_dmso centre k=2 draw0,reimaging_s1,81.6,71.7
+k_dmso centre k=2 draw0,reimaging_s2,81.6,71.7
+k_dmso centre k=2 draw0,standard_s0,77.7,65.2
+k_dmso centre k=2 draw0,standard_s1,78.6,64.1
+k_dmso centre k=2 draw0,standard_s2,78.6,65.2
+k_dmso tvn k=2 draw0,frozen,96.1,92.4
+k_dmso tvn k=2 draw0,reimaging_s0,96.1,89.1
+k_dmso tvn k=2 draw0,reimaging_s1,96.1,89.1
+k_dmso tvn k=2 draw0,reimaging_s2,96.1,89.1
+k_dmso tvn k=2 draw0,standard_s0,95.1,89.1
+k_dmso tvn k=2 draw0,standard_s1,94.2,89.1
+k_dmso tvn k=2 draw0,standard_s2,95.1,91.3
+k_dmso centre k=2 draw1,frozen,84.5,67.4
+k_dmso centre k=2 draw1,reimaging_s0,85.4,71.7
+k_dmso centre k=2 draw1,reimaging_s1,86.4,73.9
+k_dmso centre k=2 draw1,reimaging_s2,85.4,72.8
+k_dmso centre k=2 draw1,standard_s0,81.6,60.9
+k_dmso centre k=2 draw1,standard_s1,82.5,60.9
+k_dmso centre k=2 draw1,standard_s2,81.6,60.9
+k_dmso tvn k=2 draw1,frozen,96.1,90.2
+k_dmso tvn k=2 draw1,reimaging_s0,98.1,91.3
+k_dmso tvn k=2 draw1,reimaging_s1,98.1,91.3
+k_dmso tvn k=2 draw1,reimaging_s2,98.1,91.3
+k_dmso tvn k=2 draw1,standard_s0,96.1,91.3
+k_dmso tvn k=2 draw1,standard_s1,96.1,91.3
+k_dmso tvn k=2 draw1,standard_s2,96.1,91.3
+k_dmso centre k=2 draw2,frozen,79.6,75.0
+k_dmso centre k=2 draw2,reimaging_s0,82.5,69.6
+k_dmso centre k=2 draw2,reimaging_s1,83.5,73.9
+k_dmso centre k=2 draw2,reimaging_s2,83.5,68.5
+k_dmso centre k=2 draw2,standard_s0,77.7,69.6
+k_dmso centre k=2 draw2,standard_s1,77.7,70.7
+k_dmso centre k=2 draw2,standard_s2,77.7,70.7
+k_dmso tvn k=2 draw2,frozen,93.2,88.0
+k_dmso tvn k=2 draw2,reimaging_s0,96.1,89.1
+k_dmso tvn k=2 draw2,reimaging_s1,96.1,89.1
+k_dmso tvn k=2 draw2,reimaging_s2,96.1,89.1
+k_dmso tvn k=2 draw2,standard_s0,91.3,85.9
+k_dmso tvn k=2 draw2,standard_s1,91.3,84.8
+k_dmso tvn k=2 draw2,standard_s2,92.2,87.0
+k_dmso centre k=2 draw3,frozen,78.6,66.3
+k_dmso centre k=2 draw3,reimaging_s0,81.6,75.0
+k_dmso centre k=2 draw3,reimaging_s1,81.6,75.0
+k_dmso centre k=2 draw3,reimaging_s2,82.5,73.9
+k_dmso centre k=2 draw3,standard_s0,77.7,67.4
+k_dmso centre k=2 draw3,standard_s1,78.6,67.4
+k_dmso centre k=2 draw3,standard_s2,78.6,68.5
+k_dmso tvn k=2 draw3,frozen,96.1,92.4
+k_dmso tvn k=2 draw3,reimaging_s0,98.1,92.4
+k_dmso tvn k=2 draw3,reimaging_s1,98.1,92.4
+k_dmso tvn k=2 draw3,reimaging_s2,97.1,92.4
+k_dmso tvn k=2 draw3,standard_s0,95.1,91.3
+k_dmso tvn k=2 draw3,standard_s1,96.1,91.3
+k_dmso tvn k=2 draw3,standard_s2,96.1,91.3
+k_dmso centre k=2 draw4,frozen,81.6,68.5
+k_dmso centre k=2 draw4,reimaging_s0,86.4,71.7
+k_dmso centre k=2 draw4,reimaging_s1,86.4,70.7
+k_dmso centre k=2 draw4,reimaging_s2,87.4,71.7
+k_dmso centre k=2 draw4,standard_s0,80.6,62.0
+k_dmso centre k=2 draw4,standard_s1,81.6,63.0
+k_dmso centre k=2 draw4,standard_s2,82.5,65.2
+k_dmso tvn k=2 draw4,frozen,94.2,89.1
+k_dmso tvn k=2 draw4,reimaging_s0,95.1,88.0
+k_dmso tvn k=2 draw4,reimaging_s1,95.1,88.0
+k_dmso tvn k=2 draw4,reimaging_s2,96.1,89.1
+k_dmso tvn k=2 draw4,standard_s0,92.2,89.1
+k_dmso tvn k=2 draw4,standard_s1,93.2,90.2
+k_dmso tvn k=2 draw4,standard_s2,93.2,90.2
+k_dmso centre k=2 draw5,frozen,82.5,67.4
+k_dmso centre k=2 draw5,reimaging_s0,86.4,76.1
+k_dmso centre k=2 draw5,reimaging_s1,87.4,76.1
+k_dmso centre k=2 draw5,reimaging_s2,85.4,76.1
+k_dmso centre k=2 draw5,standard_s0,82.5,64.1
+k_dmso centre k=2 draw5,standard_s1,82.5,64.1
+k_dmso centre k=2 draw5,standard_s2,81.6,64.1
+k_dmso tvn k=2 draw5,frozen,96.1,91.3
+k_dmso tvn k=2 draw5,reimaging_s0,97.1,90.2
+k_dmso tvn k=2 draw5,reimaging_s1,98.1,91.3
+k_dmso tvn k=2 draw5,reimaging_s2,98.1,91.3
+k_dmso tvn k=2 draw5,standard_s0,96.1,90.2
+k_dmso tvn k=2 draw5,standard_s1,95.1,89.1
+k_dmso tvn k=2 draw5,standard_s2,95.1,90.2
+k_dmso centre k=2 draw6,frozen,80.6,65.2
+k_dmso centre k=2 draw6,reimaging_s0,86.4,69.6
+k_dmso centre k=2 draw6,reimaging_s1,87.4,70.7
+k_dmso centre k=2 draw6,reimaging_s2,86.4,69.6
+k_dmso centre k=2 draw6,standard_s0,79.6,66.3
+k_dmso centre k=2 draw6,standard_s1,79.6,66.3
+k_dmso centre k=2 draw6,standard_s2,80.6,66.3
+k_dmso tvn k=2 draw6,frozen,94.2,88.0
+k_dmso tvn k=2 draw6,reimaging_s0,96.1,89.1
+k_dmso tvn k=2 draw6,reimaging_s1,96.1,89.1
+k_dmso tvn k=2 draw6,reimaging_s2,96.1,89.1
+k_dmso tvn k=2 draw6,standard_s0,92.2,87.0
+k_dmso tvn k=2 draw6,standard_s1,93.2,87.0
+k_dmso tvn k=2 draw6,standard_s2,94.2,87.0
+k_dmso centre k=2 draw7,frozen,85.4,68.5
+k_dmso centre k=2 draw7,reimaging_s0,88.3,79.3
+k_dmso centre k=2 draw7,reimaging_s1,88.3,79.3
+k_dmso centre k=2 draw7,reimaging_s2,88.3,80.4
+k_dmso centre k=2 draw7,standard_s0,84.5,64.1
+k_dmso centre k=2 draw7,standard_s1,84.5,65.2
+k_dmso centre k=2 draw7,standard_s2,84.5,65.2
+k_dmso tvn k=2 draw7,frozen,94.2,92.4
+k_dmso tvn k=2 draw7,reimaging_s0,96.1,90.2
+k_dmso tvn k=2 draw7,reimaging_s1,96.1,90.2
+k_dmso tvn k=2 draw7,reimaging_s2,97.1,91.3
+k_dmso tvn k=2 draw7,standard_s0,92.2,91.3
+k_dmso tvn k=2 draw7,standard_s1,92.2,90.2
+k_dmso tvn k=2 draw7,standard_s2,93.2,91.3
+k_dmso centre k=2 draw8,frozen,86.4,67.4
+k_dmso centre k=2 draw8,reimaging_s0,88.3,70.7
+k_dmso centre k=2 draw8,reimaging_s1,88.3,70.7
+k_dmso centre k=2 draw8,reimaging_s2,88.3,70.7
+k_dmso centre k=2 draw8,standard_s0,85.4,64.1
+k_dmso centre k=2 draw8,standard_s1,85.4,64.1
+k_dmso centre k=2 draw8,standard_s2,85.4,64.1
+k_dmso tvn k=2 draw8,frozen,96.1,94.6
+k_dmso tvn k=2 draw8,reimaging_s0,98.1,91.3
+k_dmso tvn k=2 draw8,reimaging_s1,98.1,91.3
+k_dmso tvn k=2 draw8,reimaging_s2,98.1,91.3
+k_dmso tvn k=2 draw8,standard_s0,96.1,91.3
+k_dmso tvn k=2 draw8,standard_s1,96.1,90.2
+k_dmso tvn k=2 draw8,standard_s2,96.1,91.3
+k_dmso centre k=2 draw9,frozen,73.8,59.8
+k_dmso centre k=2 draw9,reimaging_s0,80.6,66.3
+k_dmso centre k=2 draw9,reimaging_s1,80.6,66.3
+k_dmso centre k=2 draw9,reimaging_s2,80.6,66.3
+k_dmso centre k=2 draw9,standard_s0,75.7,62.0
+k_dmso centre k=2 draw9,standard_s1,75.7,62.0
+k_dmso centre k=2 draw9,standard_s2,76.7,63.0
+k_dmso tvn k=2 draw9,frozen,93.2,89.1
+k_dmso tvn k=2 draw9,reimaging_s0,96.1,90.2
+k_dmso tvn k=2 draw9,reimaging_s1,96.1,90.2
+k_dmso tvn k=2 draw9,reimaging_s2,96.1,90.2
+k_dmso tvn k=2 draw9,standard_s0,93.2,88.0
+k_dmso tvn k=2 draw9,standard_s1,93.2,88.0
+k_dmso tvn k=2 draw9,standard_s2,93.2,88.0
+k_dmso centre k=2 draw10,frozen,81.6,56.5
+k_dmso centre k=2 draw10,reimaging_s0,87.4,65.2
+k_dmso centre k=2 draw10,reimaging_s1,87.4,65.2
+k_dmso centre k=2 draw10,reimaging_s2,87.4,65.2
+k_dmso centre k=2 draw10,standard_s0,80.6,57.6
+k_dmso centre k=2 draw10,standard_s1,80.6,56.5
+k_dmso centre k=2 draw10,standard_s2,80.6,56.5
+k_dmso tvn k=2 draw10,frozen,96.1,93.5
+k_dmso tvn k=2 draw10,reimaging_s0,98.1,91.3
+k_dmso tvn k=2 draw10,reimaging_s1,98.1,91.3
+k_dmso tvn k=2 draw10,reimaging_s2,97.1,91.3
+k_dmso tvn k=2 draw10,standard_s0,95.1,92.4
+k_dmso tvn k=2 draw10,standard_s1,95.1,92.4
+k_dmso tvn k=2 draw10,standard_s2,94.2,92.4
+k_dmso centre k=2 draw11,frozen,80.6,71.7
+k_dmso centre k=2 draw11,reimaging_s0,89.3,76.1
+k_dmso centre k=2 draw11,reimaging_s1,89.3,77.2
+k_dmso centre k=2 draw11,reimaging_s2,89.3,77.2
+k_dmso centre k=2 draw11,standard_s0,80.6,67.4
+k_dmso centre k=2 draw11,standard_s1,82.5,66.3
+k_dmso centre k=2 draw11,standard_s2,81.6,67.4
+k_dmso tvn k=2 draw11,frozen,96.1,91.3
+k_dmso tvn k=2 draw11,reimaging_s0,96.1,90.2
+k_dmso tvn k=2 draw11,reimaging_s1,96.1,90.2
+k_dmso tvn k=2 draw11,reimaging_s2,96.1,90.2
+k_dmso tvn k=2 draw11,standard_s0,96.1,93.5
+k_dmso tvn k=2 draw11,standard_s1,95.1,92.4
+k_dmso tvn k=2 draw11,standard_s2,95.1,92.4
+k_dmso centre k=2 draw12,frozen,82.5,73.9
+k_dmso centre k=2 draw12,reimaging_s0,88.3,75.0
+k_dmso centre k=2 draw12,reimaging_s1,88.3,76.1
+k_dmso centre k=2 draw12,reimaging_s2,88.3,72.8
+k_dmso centre k=2 draw12,standard_s0,81.6,67.4
+k_dmso centre k=2 draw12,standard_s1,81.6,67.4
+k_dmso centre k=2 draw12,standard_s2,81.6,68.5
+k_dmso tvn k=2 draw12,frozen,98.1,92.4
+k_dmso tvn k=2 draw12,reimaging_s0,98.1,91.3
+k_dmso tvn k=2 draw12,reimaging_s1,98.1,91.3
+k_dmso tvn k=2 draw12,reimaging_s2,98.1,91.3
+k_dmso tvn k=2 draw12,standard_s0,97.1,90.2
+k_dmso tvn k=2 draw12,standard_s1,97.1,90.2
+k_dmso tvn k=2 draw12,standard_s2,97.1,91.3
+k_dmso centre k=2 draw13,frozen,81.6,67.4
+k_dmso centre k=2 draw13,reimaging_s0,88.3,70.7
+k_dmso centre k=2 draw13,reimaging_s1,88.3,70.7
+k_dmso centre k=2 draw13,reimaging_s2,87.4,70.7
+k_dmso centre k=2 draw13,standard_s0,78.6,65.2
+k_dmso centre k=2 draw13,standard_s1,79.6,63.0
+k_dmso centre k=2 draw13,standard_s2,79.6,65.2
+k_dmso tvn k=2 draw13,frozen,97.1,92.4
+k_dmso tvn k=2 draw13,reimaging_s0,98.1,92.4
+k_dmso tvn k=2 draw13,reimaging_s1,98.1,92.4
+k_dmso tvn k=2 draw13,reimaging_s2,98.1,92.4
+k_dmso tvn k=2 draw13,standard_s0,95.1,91.3
+k_dmso tvn k=2 draw13,standard_s1,95.1,91.3
+k_dmso tvn k=2 draw13,standard_s2,95.1,91.3
+k_dmso centre k=2 draw14,frozen,82.5,65.2
+k_dmso centre k=2 draw14,reimaging_s0,82.5,72.8
+k_dmso centre k=2 draw14,reimaging_s1,82.5,70.7
+k_dmso centre k=2 draw14,reimaging_s2,82.5,72.8
+k_dmso centre k=2 draw14,standard_s0,80.6,62.0
+k_dmso centre k=2 draw14,standard_s1,81.6,62.0
+k_dmso centre k=2 draw14,standard_s2,81.6,62.0
+k_dmso tvn k=2 draw14,frozen,94.2,89.1
+k_dmso tvn k=2 draw14,reimaging_s0,96.1,90.2
+k_dmso tvn k=2 draw14,reimaging_s1,96.1,90.2
+k_dmso tvn k=2 draw14,reimaging_s2,96.1,91.3
+k_dmso tvn k=2 draw14,standard_s0,93.2,88.0
+k_dmso tvn k=2 draw14,standard_s1,94.2,88.0
+k_dmso tvn k=2 draw14,standard_s2,94.2,89.1
+k_dmso centre k=2 draw15,frozen,81.6,67.4
+k_dmso centre k=2 draw15,reimaging_s0,86.4,70.7
+k_dmso centre k=2 draw15,reimaging_s1,85.4,70.7
+k_dmso centre k=2 draw15,reimaging_s2,86.4,70.7
+k_dmso centre k=2 draw15,standard_s0,78.6,64.1
+k_dmso centre k=2 draw15,standard_s1,80.6,64.1
+k_dmso centre k=2 draw15,standard_s2,78.6,65.2
+k_dmso tvn k=2 draw15,frozen,91.3,93.5
+k_dmso tvn k=2 draw15,reimaging_s0,97.1,90.2
+k_dmso tvn k=2 draw15,reimaging_s1,98.1,91.3
+k_dmso tvn k=2 draw15,reimaging_s2,97.1,90.2
+k_dmso tvn k=2 draw15,standard_s0,89.3,90.2
+k_dmso tvn k=2 draw15,standard_s1,90.3,89.1
+k_dmso tvn k=2 draw15,standard_s2,90.3,91.3
+k_dmso centre k=2 draw16,frozen,79.6,70.7
+k_dmso centre k=2 draw16,reimaging_s0,87.4,73.9
+k_dmso centre k=2 draw16,reimaging_s1,86.4,73.9
+k_dmso centre k=2 draw16,reimaging_s2,87.4,73.9
+k_dmso centre k=2 draw16,standard_s0,81.6,66.3
+k_dmso centre k=2 draw16,standard_s1,80.6,66.3
+k_dmso centre k=2 draw16,standard_s2,79.6,66.3
+k_dmso tvn k=2 draw16,frozen,94.2,93.5
+k_dmso tvn k=2 draw16,reimaging_s0,98.1,91.3
+k_dmso tvn k=2 draw16,reimaging_s1,98.1,91.3
+k_dmso tvn k=2 draw16,reimaging_s2,98.1,91.3
+k_dmso tvn k=2 draw16,standard_s0,92.2,91.3
+k_dmso tvn k=2 draw16,standard_s1,92.2,91.3
+k_dmso tvn k=2 draw16,standard_s2,92.2,91.3
+k_dmso centre k=2 draw17,frozen,74.8,56.5
+k_dmso centre k=2 draw17,reimaging_s0,81.6,66.3
+k_dmso centre k=2 draw17,reimaging_s1,81.6,65.2
+k_dmso centre k=2 draw17,reimaging_s2,81.6,65.2
+k_dmso centre k=2 draw17,standard_s0,74.8,60.9
+k_dmso centre k=2 draw17,standard_s1,75.7,62.0
+k_dmso centre k=2 draw17,standard_s2,74.8,60.9
+k_dmso tvn k=2 draw17,frozen,91.3,89.1
+k_dmso tvn k=2 draw17,reimaging_s0,93.2,87.0
+k_dmso tvn k=2 draw17,reimaging_s1,94.2,88.0
+k_dmso tvn k=2 draw17,reimaging_s2,94.2,88.0
+k_dmso tvn k=2 draw17,standard_s0,92.2,87.0
+k_dmso tvn k=2 draw17,standard_s1,92.2,87.0
+k_dmso tvn k=2 draw17,standard_s2,91.3,87.0
+k_dmso centre k=2 draw18,frozen,77.7,67.4
+k_dmso centre k=2 draw18,reimaging_s0,82.5,73.9
+k_dmso centre k=2 draw18,reimaging_s1,82.5,73.9
+k_dmso centre k=2 draw18,reimaging_s2,82.5,73.9
+k_dmso centre k=2 draw18,standard_s0,76.7,65.2
+k_dmso centre k=2 draw18,standard_s1,77.7,65.2
+k_dmso centre k=2 draw18,standard_s2,77.7,65.2
+k_dmso tvn k=2 draw18,frozen,97.1,91.3
+k_dmso tvn k=2 draw18,reimaging_s0,96.1,89.1
+k_dmso tvn k=2 draw18,reimaging_s1,96.1,89.1
+k_dmso tvn k=2 draw18,reimaging_s2,96.1,89.1
+k_dmso tvn k=2 draw18,standard_s0,95.1,89.1
+k_dmso tvn k=2 draw18,standard_s1,95.1,89.1
+k_dmso tvn k=2 draw18,standard_s2,96.1,90.2
+k_dmso centre k=2 draw19,frozen,78.6,63.0
+k_dmso centre k=2 draw19,reimaging_s0,81.6,68.5
+k_dmso centre k=2 draw19,reimaging_s1,82.5,68.5
+k_dmso centre k=2 draw19,reimaging_s2,82.5,68.5
+k_dmso centre k=2 draw19,standard_s0,78.6,64.1
+k_dmso centre k=2 draw19,standard_s1,78.6,62.0
+k_dmso centre k=2 draw19,standard_s2,78.6,64.1
+k_dmso tvn k=2 draw19,frozen,94.2,89.1
+k_dmso tvn k=2 draw19,reimaging_s0,98.1,91.3
+k_dmso tvn k=2 draw19,reimaging_s1,98.1,91.3
+k_dmso tvn k=2 draw19,reimaging_s2,98.1,91.3
+k_dmso tvn k=2 draw19,standard_s0,92.2,88.0
+k_dmso tvn k=2 draw19,standard_s1,92.2,88.0
+k_dmso tvn k=2 draw19,standard_s2,92.2,88.0
+k_dmso centre k=3 draw0,frozen,83.5,66.3
+k_dmso centre k=3 draw0,reimaging_s0,88.3,75.0
+k_dmso centre k=3 draw0,reimaging_s1,87.4,73.9
+k_dmso centre k=3 draw0,reimaging_s2,88.3,73.9
+k_dmso centre k=3 draw0,standard_s0,83.5,62.0
+k_dmso centre k=3 draw0,standard_s1,82.5,60.9
+k_dmso centre k=3 draw0,standard_s2,83.5,63.0
+k_dmso tvn k=3 draw0,frozen,97.1,92.4
+k_dmso tvn k=3 draw0,reimaging_s0,96.1,91.3
+k_dmso tvn k=3 draw0,reimaging_s1,96.1,91.3
+k_dmso tvn k=3 draw0,reimaging_s2,96.1,91.3
+k_dmso tvn k=3 draw0,standard_s0,97.1,93.5
+k_dmso tvn k=3 draw0,standard_s1,97.1,92.4
+k_dmso tvn k=3 draw0,standard_s2,97.1,93.5
+k_dmso centre k=3 draw1,frozen,84.5,62.0
+k_dmso centre k=3 draw1,reimaging_s0,88.3,68.5
+k_dmso centre k=3 draw1,reimaging_s1,88.3,68.5
+k_dmso centre k=3 draw1,reimaging_s2,88.3,70.7
+k_dmso centre k=3 draw1,standard_s0,84.5,62.0
+k_dmso centre k=3 draw1,standard_s1,84.5,62.0
+k_dmso centre k=3 draw1,standard_s2,84.5,62.0
+k_dmso tvn k=3 draw1,frozen,98.1,92.4
+k_dmso tvn k=3 draw1,reimaging_s0,98.1,91.3
+k_dmso tvn k=3 draw1,reimaging_s1,98.1,92.4
+k_dmso tvn k=3 draw1,reimaging_s2,98.1,92.4
+k_dmso tvn k=3 draw1,standard_s0,97.1,93.5
+k_dmso tvn k=3 draw1,standard_s1,97.1,93.5
+k_dmso tvn k=3 draw1,standard_s2,97.1,93.5
+k_dmso centre k=3 draw2,frozen,80.6,68.5
+k_dmso centre k=3 draw2,reimaging_s0,83.5,73.9
+k_dmso centre k=3 draw2,reimaging_s1,83.5,73.9
+k_dmso centre k=3 draw2,reimaging_s2,83.5,73.9
+k_dmso centre k=3 draw2,standard_s0,78.6,69.6
+k_dmso centre k=3 draw2,standard_s1,80.6,69.6
+k_dmso centre k=3 draw2,standard_s2,80.6,69.6
+k_dmso tvn k=3 draw2,frozen,94.2,88.0
+k_dmso tvn k=3 draw2,reimaging_s0,95.1,89.1
+k_dmso tvn k=3 draw2,reimaging_s1,95.1,89.1
+k_dmso tvn k=3 draw2,reimaging_s2,95.1,89.1
+k_dmso tvn k=3 draw2,standard_s0,92.2,88.0
+k_dmso tvn k=3 draw2,standard_s1,93.2,90.2
+k_dmso tvn k=3 draw2,standard_s2,93.2,89.1
+k_dmso centre k=3 draw3,frozen,82.5,63.0
+k_dmso centre k=3 draw3,reimaging_s0,87.4,71.7
+k_dmso centre k=3 draw3,reimaging_s1,88.3,71.7
+k_dmso centre k=3 draw3,reimaging_s2,87.4,71.7
+k_dmso centre k=3 draw3,standard_s0,81.6,62.0
+k_dmso centre k=3 draw3,standard_s1,82.5,59.8
+k_dmso centre k=3 draw3,standard_s2,82.5,62.0
+k_dmso tvn k=3 draw3,frozen,97.1,92.4
+k_dmso tvn k=3 draw3,reimaging_s0,97.1,93.5
+k_dmso tvn k=3 draw3,reimaging_s1,97.1,92.4
+k_dmso tvn k=3 draw3,reimaging_s2,97.1,93.5
+k_dmso tvn k=3 draw3,standard_s0,97.1,94.6
+k_dmso tvn k=3 draw3,standard_s1,97.1,93.5
+k_dmso tvn k=3 draw3,standard_s2,97.1,94.6
+k_dmso centre k=3 draw4,frozen,81.6,75.0
+k_dmso centre k=3 draw4,reimaging_s0,88.3,75.0
+k_dmso centre k=3 draw4,reimaging_s1,88.3,75.0
+k_dmso centre k=3 draw4,reimaging_s2,88.3,75.0
+k_dmso centre k=3 draw4,standard_s0,80.6,72.8
+k_dmso centre k=3 draw4,standard_s1,81.6,71.7
+k_dmso centre k=3 draw4,standard_s2,80.6,71.7
+k_dmso tvn k=3 draw4,frozen,97.1,91.3
+k_dmso tvn k=3 draw4,reimaging_s0,96.1,89.1
+k_dmso tvn k=3 draw4,reimaging_s1,96.1,90.2
+k_dmso tvn k=3 draw4,reimaging_s2,96.1,90.2
+k_dmso tvn k=3 draw4,standard_s0,95.1,90.2
+k_dmso tvn k=3 draw4,standard_s1,95.1,90.2
+k_dmso tvn k=3 draw4,standard_s2,95.1,91.3
+k_dmso centre k=3 draw5,frozen,84.5,65.2
+k_dmso centre k=3 draw5,reimaging_s0,88.3,69.6
+k_dmso centre k=3 draw5,reimaging_s1,89.3,70.7
+k_dmso centre k=3 draw5,reimaging_s2,88.3,70.7
+k_dmso centre k=3 draw5,standard_s0,82.5,63.0
+k_dmso centre k=3 draw5,standard_s1,85.4,62.0
+k_dmso centre k=3 draw5,standard_s2,83.5,64.1
+k_dmso tvn k=3 draw5,frozen,97.1,92.4
+k_dmso tvn k=3 draw5,reimaging_s0,98.1,92.4
+k_dmso tvn k=3 draw5,reimaging_s1,98.1,92.4
+k_dmso tvn k=3 draw5,reimaging_s2,98.1,92.4
+k_dmso tvn k=3 draw5,standard_s0,97.1,92.4
+k_dmso tvn k=3 draw5,standard_s1,97.1,92.4
+k_dmso tvn k=3 draw5,standard_s2,97.1,92.4
+k_dmso centre k=3 draw6,frozen,80.6,68.5
+k_dmso centre k=3 draw6,reimaging_s0,83.5,72.8
+k_dmso centre k=3 draw6,reimaging_s1,83.5,72.8
+k_dmso centre k=3 draw6,reimaging_s2,83.5,72.8
+k_dmso centre k=3 draw6,standard_s0,79.6,67.4
+k_dmso centre k=3 draw6,standard_s1,79.6,66.3
+k_dmso centre k=3 draw6,standard_s2,79.6,66.3
+k_dmso tvn k=3 draw6,frozen,95.1,90.2
+k_dmso tvn k=3 draw6,reimaging_s0,96.1,91.3
+k_dmso tvn k=3 draw6,reimaging_s1,96.1,90.2
+k_dmso tvn k=3 draw6,reimaging_s2,96.1,91.3
+k_dmso tvn k=3 draw6,standard_s0,95.1,91.3
+k_dmso tvn k=3 draw6,standard_s1,95.1,91.3
+k_dmso tvn k=3 draw6,standard_s2,95.1,91.3
+k_dmso centre k=3 draw7,frozen,80.6,70.7
+k_dmso centre k=3 draw7,reimaging_s0,87.4,73.9
+k_dmso centre k=3 draw7,reimaging_s1,87.4,75.0
+k_dmso centre k=3 draw7,reimaging_s2,87.4,73.9
+k_dmso centre k=3 draw7,standard_s0,79.6,64.1
+k_dmso centre k=3 draw7,standard_s1,79.6,62.0
+k_dmso centre k=3 draw7,standard_s2,80.6,64.1
+k_dmso tvn k=3 draw7,frozen,97.1,93.5
+k_dmso tvn k=3 draw7,reimaging_s0,98.1,92.4
+k_dmso tvn k=3 draw7,reimaging_s1,98.1,92.4
+k_dmso tvn k=3 draw7,reimaging_s2,98.1,92.4
+k_dmso tvn k=3 draw7,standard_s0,97.1,93.5
+k_dmso tvn k=3 draw7,standard_s1,96.1,92.4
+k_dmso tvn k=3 draw7,standard_s2,97.1,93.5
+k_dmso centre k=3 draw8,frozen,82.5,66.3
+k_dmso centre k=3 draw8,reimaging_s0,89.3,75.0
+k_dmso centre k=3 draw8,reimaging_s1,89.3,73.9
+k_dmso centre k=3 draw8,reimaging_s2,89.3,73.9
+k_dmso centre k=3 draw8,standard_s0,80.6,64.1
+k_dmso centre k=3 draw8,standard_s1,84.5,63.0
+k_dmso centre k=3 draw8,standard_s2,83.5,65.2
+k_dmso tvn k=3 draw8,frozen,97.1,94.6
+k_dmso tvn k=3 draw8,reimaging_s0,98.1,91.3
+k_dmso tvn k=3 draw8,reimaging_s1,98.1,92.4
+k_dmso tvn k=3 draw8,reimaging_s2,98.1,92.4
+k_dmso tvn k=3 draw8,standard_s0,96.1,94.6
+k_dmso tvn k=3 draw8,standard_s1,96.1,92.4
+k_dmso tvn k=3 draw8,standard_s2,96.1,93.5
+k_dmso centre k=3 draw9,frozen,83.5,60.9
+k_dmso centre k=3 draw9,reimaging_s0,89.3,67.4
+k_dmso centre k=3 draw9,reimaging_s1,89.3,66.3
+k_dmso centre k=3 draw9,reimaging_s2,88.3,66.3
+k_dmso centre k=3 draw9,standard_s0,84.5,59.8
+k_dmso centre k=3 draw9,standard_s1,83.5,59.8
+k_dmso centre k=3 draw9,standard_s2,83.5,59.8
+k_dmso tvn k=3 draw9,frozen,96.1,91.3
+k_dmso tvn k=3 draw9,reimaging_s0,97.1,90.2
+k_dmso tvn k=3 draw9,reimaging_s1,97.1,90.2
+k_dmso tvn k=3 draw9,reimaging_s2,97.1,90.2
+k_dmso tvn k=3 draw9,standard_s0,93.2,89.1
+k_dmso tvn k=3 draw9,standard_s1,93.2,89.1
+k_dmso tvn k=3 draw9,standard_s2,93.2,89.1
+k_dmso centre k=3 draw10,frozen,79.6,64.1
+k_dmso centre k=3 draw10,reimaging_s0,86.4,70.7
+k_dmso centre k=3 draw10,reimaging_s1,86.4,70.7
+k_dmso centre k=3 draw10,reimaging_s2,86.4,69.6
+k_dmso centre k=3 draw10,standard_s0,78.6,58.7
+k_dmso centre k=3 draw10,standard_s1,78.6,58.7
+k_dmso centre k=3 draw10,standard_s2,78.6,59.8
+k_dmso tvn k=3 draw10,frozen,97.1,91.3
+k_dmso tvn k=3 draw10,reimaging_s0,98.1,92.4
+k_dmso tvn k=3 draw10,reimaging_s1,98.1,92.4
+k_dmso tvn k=3 draw10,reimaging_s2,98.1,92.4
+k_dmso tvn k=3 draw10,standard_s0,96.1,91.3
+k_dmso tvn k=3 draw10,standard_s1,95.1,89.1
+k_dmso tvn k=3 draw10,standard_s2,96.1,91.3
+k_dmso centre k=3 draw11,frozen,80.6,63.0
+k_dmso centre k=3 draw11,reimaging_s0,84.5,69.6
+k_dmso centre k=3 draw11,reimaging_s1,84.5,69.6
+k_dmso centre k=3 draw11,reimaging_s2,83.5,68.5
+k_dmso centre k=3 draw11,standard_s0,79.6,64.1
+k_dmso centre k=3 draw11,standard_s1,79.6,63.0
+k_dmso centre k=3 draw11,standard_s2,79.6,64.1
+k_dmso tvn k=3 draw11,frozen,95.1,92.4
+k_dmso tvn k=3 draw11,reimaging_s0,98.1,92.4
+k_dmso tvn k=3 draw11,reimaging_s1,98.1,92.4
+k_dmso tvn k=3 draw11,reimaging_s2,98.1,92.4
+k_dmso tvn k=3 draw11,standard_s0,95.1,91.3
+k_dmso tvn k=3 draw11,standard_s1,95.1,91.3
+k_dmso tvn k=3 draw11,standard_s2,96.1,93.5
+k_dmso centre k=3 draw12,frozen,83.5,65.2
+k_dmso centre k=3 draw12,reimaging_s0,87.4,69.6
+k_dmso centre k=3 draw12,reimaging_s1,87.4,70.7
+k_dmso centre k=3 draw12,reimaging_s2,87.4,70.7
+k_dmso centre k=3 draw12,standard_s0,82.5,60.9
+k_dmso centre k=3 draw12,standard_s1,82.5,60.9
+k_dmso centre k=3 draw12,standard_s2,82.5,60.9
+k_dmso tvn k=3 draw12,frozen,97.1,94.6
+k_dmso tvn k=3 draw12,reimaging_s0,98.1,92.4
+k_dmso tvn k=3 draw12,reimaging_s1,98.1,92.4
+k_dmso tvn k=3 draw12,reimaging_s2,98.1,92.4
+k_dmso tvn k=3 draw12,standard_s0,97.1,93.5
+k_dmso tvn k=3 draw12,standard_s1,97.1,92.4
+k_dmso tvn k=3 draw12,standard_s2,97.1,93.5
+k_dmso centre k=3 draw13,frozen,85.4,65.2
+k_dmso centre k=3 draw13,reimaging_s0,88.3,73.9
+k_dmso centre k=3 draw13,reimaging_s1,88.3,73.9
+k_dmso centre k=3 draw13,reimaging_s2,88.3,72.8
+k_dmso centre k=3 draw13,standard_s0,83.5,60.9
+k_dmso centre k=3 draw13,standard_s1,85.4,60.9
+k_dmso centre k=3 draw13,standard_s2,85.4,63.0
+k_dmso tvn k=3 draw13,frozen,97.1,94.6
+k_dmso tvn k=3 draw13,reimaging_s0,96.1,91.3
+k_dmso tvn k=3 draw13,reimaging_s1,96.1,91.3
+k_dmso tvn k=3 draw13,reimaging_s2,96.1,91.3
+k_dmso tvn k=3 draw13,standard_s0,97.1,93.5
+k_dmso tvn k=3 draw13,standard_s1,97.1,93.5
+k_dmso tvn k=3 draw13,standard_s2,97.1,93.5
+k_dmso centre k=3 draw14,frozen,78.6,75.0
+k_dmso centre k=3 draw14,reimaging_s0,84.5,75.0
+k_dmso centre k=3 draw14,reimaging_s1,83.5,75.0
+k_dmso centre k=3 draw14,reimaging_s2,84.5,75.0
+k_dmso centre k=3 draw14,standard_s0,79.6,71.7
+k_dmso centre k=3 draw14,standard_s1,80.6,72.8
+k_dmso centre k=3 draw14,standard_s2,80.6,72.8
+k_dmso tvn k=3 draw14,frozen,96.1,92.4
+k_dmso tvn k=3 draw14,reimaging_s0,97.1,92.4
+k_dmso tvn k=3 draw14,reimaging_s1,97.1,92.4
+k_dmso tvn k=3 draw14,reimaging_s2,97.1,92.4
+k_dmso tvn k=3 draw14,standard_s0,94.2,90.2
+k_dmso tvn k=3 draw14,standard_s1,93.2,90.2
+k_dmso tvn k=3 draw14,standard_s2,94.2,90.2
+k_dmso centre k=3 draw15,frozen,83.5,60.9
+k_dmso centre k=3 draw15,reimaging_s0,88.3,70.7
+k_dmso centre k=3 draw15,reimaging_s1,88.3,72.8
+k_dmso centre k=3 draw15,reimaging_s2,88.3,71.7
+k_dmso centre k=3 draw15,standard_s0,83.5,58.7
+k_dmso centre k=3 draw15,standard_s1,83.5,57.6
+k_dmso centre k=3 draw15,standard_s2,83.5,57.6
+k_dmso tvn k=3 draw15,frozen,98.1,93.5
+k_dmso tvn k=3 draw15,reimaging_s0,98.1,92.4
+k_dmso tvn k=3 draw15,reimaging_s1,98.1,92.4
+k_dmso tvn k=3 draw15,reimaging_s2,98.1,92.4
+k_dmso tvn k=3 draw15,standard_s0,97.1,92.4
+k_dmso tvn k=3 draw15,standard_s1,97.1,92.4
+k_dmso tvn k=3 draw15,standard_s2,97.1,92.4
+k_dmso centre k=3 draw16,frozen,80.6,71.7
+k_dmso centre k=3 draw16,reimaging_s0,84.5,73.9
+k_dmso centre k=3 draw16,reimaging_s1,84.5,72.8
+k_dmso centre k=3 draw16,reimaging_s2,84.5,72.8
+k_dmso centre k=3 draw16,standard_s0,82.5,65.2
+k_dmso centre k=3 draw16,standard_s1,82.5,63.0
+k_dmso centre k=3 draw16,standard_s2,82.5,67.4
+k_dmso tvn k=3 draw16,frozen,98.1,92.4
+k_dmso tvn k=3 draw16,reimaging_s0,98.1,92.4
+k_dmso tvn k=3 draw16,reimaging_s1,98.1,92.4
+k_dmso tvn k=3 draw16,reimaging_s2,98.1,92.4
+k_dmso tvn k=3 draw16,standard_s0,97.1,92.4
+k_dmso tvn k=3 draw16,standard_s1,94.2,90.2
+k_dmso tvn k=3 draw16,standard_s2,97.1,92.4
+k_dmso centre k=3 draw17,frozen,81.6,71.7
+k_dmso centre k=3 draw17,reimaging_s0,83.5,73.9
+k_dmso centre k=3 draw17,reimaging_s1,84.5,73.9
+k_dmso centre k=3 draw17,reimaging_s2,84.5,73.9
+k_dmso centre k=3 draw17,standard_s0,83.5,69.6
+k_dmso centre k=3 draw17,standard_s1,85.4,66.3
+k_dmso centre k=3 draw17,standard_s2,85.4,70.7
+k_dmso tvn k=3 draw17,frozen,96.1,91.3
+k_dmso tvn k=3 draw17,reimaging_s0,98.1,92.4
+k_dmso tvn k=3 draw17,reimaging_s1,98.1,92.4
+k_dmso tvn k=3 draw17,reimaging_s2,98.1,92.4
+k_dmso tvn k=3 draw17,standard_s0,96.1,91.3
+k_dmso tvn k=3 draw17,standard_s1,94.2,89.1
+k_dmso tvn k=3 draw17,standard_s2,94.2,90.2
+k_dmso centre k=3 draw18,frozen,78.6,67.4
+k_dmso centre k=3 draw18,reimaging_s0,80.6,72.8
+k_dmso centre k=3 draw18,reimaging_s1,80.6,71.7
+k_dmso centre k=3 draw18,reimaging_s2,80.6,71.7
+k_dmso centre k=3 draw18,standard_s0,78.6,67.4
+k_dmso centre k=3 draw18,standard_s1,78.6,66.3
+k_dmso centre k=3 draw18,standard_s2,77.7,65.2
+k_dmso tvn k=3 draw18,frozen,96.1,92.4
+k_dmso tvn k=3 draw18,reimaging_s0,98.1,91.3
+k_dmso tvn k=3 draw18,reimaging_s1,98.1,91.3
+k_dmso tvn k=3 draw18,reimaging_s2,98.1,91.3
+k_dmso tvn k=3 draw18,standard_s0,96.1,91.3
+k_dmso tvn k=3 draw18,standard_s1,96.1,92.4
+k_dmso tvn k=3 draw18,standard_s2,96.1,92.4
+k_dmso centre k=3 draw19,frozen,78.6,68.5
+k_dmso centre k=3 draw19,reimaging_s0,80.6,71.7
+k_dmso centre k=3 draw19,reimaging_s1,80.6,71.7
+k_dmso centre k=3 draw19,reimaging_s2,80.6,71.7
+k_dmso centre k=3 draw19,standard_s0,79.6,66.3
+k_dmso centre k=3 draw19,standard_s1,79.6,63.0
+k_dmso centre k=3 draw19,standard_s2,79.6,66.3
+k_dmso tvn k=3 draw19,frozen,98.1,94.6
+k_dmso tvn k=3 draw19,reimaging_s0,98.1,91.3
+k_dmso tvn k=3 draw19,reimaging_s1,98.1,91.3
+k_dmso tvn k=3 draw19,reimaging_s2,98.1,91.3
+k_dmso tvn k=3 draw19,standard_s0,96.1,92.4
+k_dmso tvn k=3 draw19,standard_s1,97.1,92.4
+k_dmso tvn k=3 draw19,standard_s2,97.1,92.4
